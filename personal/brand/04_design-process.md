@@ -1,6 +1,7 @@
 ---
 date: 2026-08-25
-version: "1.0"
+updated: 2026-11-23
+version: "1.1"
 status: Locked
 tags: [branding, process, checklist, panomete, personal-use]
 ---
@@ -51,9 +52,12 @@ tags: [branding, process, checklist, panomete, personal-use]
 When starting ANY new Panomete surface:
 
 - [ ] Open [[03_style-guide]] first
-- [ ] Use the CSS variables from §3 (or `data-theme="forest"` if using daisyUI)
+- [ ] Use the CSS variables from §3 with `data-theme="panomete"` (`forest` only as a no-custom-CSS fallback)
 - [ ] Load fonts from §4
-- [ ] Follow §9 for the surface type (web UI, presentation, API docs)
+- [ ] Follow §9 for the surface type (web UI, presentation, API docs) — decks use the §9 deck scale, not the UI scale
+- [ ] Charts use the chart palette (`chart-1..6`), never primary/secondary/accent as series
+- [ ] Text contains Thai → use Thai line-heights, no negative tracking
+- [ ] Light background → brand green = `primary-ink` #15803D
 - [ ] If a new component state is needed, use status tokens — don't invent new colors
 - [ ] If a new animal submark is needed, draw it in Penpot on 24×24 grid
 
@@ -92,11 +96,14 @@ When starting ANY new Panomete surface:
 > **Paste this at the top of any new Panomete project.**
 
 ```
-THEME:     daisyUI forest (data-theme="forest")
-BACKGROUND: #1B1717  ·  TEXT: #CAC9C9  ·  BRAND: #1FB854
-ACCENTS:   #1EB88E (secondary)  ·  #1FB8AB (accent)
-STATUS:    success #00A96E · warning #FFBE00 · error #FF5861 · info #00B5FF
-FONT:      Sarabun (body/headings)  ·  JetBrains Mono (code)
+THEME:     data-theme="panomete" (= daisyUI forest values + Panomete extensions)
+BACKGROUND: #1B1717  ·  TEXT: #CAC9C9  ·  BRAND: #1FB854 (≤10% of area)
+ON LIGHT:  brand green = #15803D (primary-ink) — never #1FB854 on white
+ACCENTS:   #1EB88E (secondary)  ·  #1FB8AB (accent) — UI only, never chart series
+CHARTS:    #1FB854 · #5AA9E6 · #E0A23B · #8B7CF6 · #F4A6C6 · #8C8F8E (in order; highlight = 1st, rest = gray)
+STATUS:    success #00A96E · warning #FFBE00 · error #FF5861 · info #00B5FF (always + icon/text)
+FONT:      Sarabun (body/headings)  ·  JetBrains Mono (code)  ·  Thai LH 1.5 headings / 1.7 body, no negative tracking
+DECK:      1920×1080 · title 36pt/72px · body ≥24pt/48px · code 20pt/40px · margin 96px
 GRID:      8pt spacing  ·  12-col / 24px gutter  ·  max 1200px
 RADIUS:    selector 1rem · field 2rem · box 1rem · border 1px · flat (no shadows)
 IMAGERY:   none — type + color + data viz only

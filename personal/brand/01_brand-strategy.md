@@ -93,6 +93,7 @@ Tone shifts by context, voice never does: same voice in a status page as in a pr
 | 2026-08-25 | JetBrains Mono as monospace | User chose it; current dev-tool standard |
 | 2026-08-25 | Wordmark only, no icon mark | User chose; honest scope — a weak mark is worse than no mark |
 | 2026-08-25 | Animal submarks for each project | User chose; leverages existing code-name system |
+| 2026-11-23 | v1.1 fixes: chart palette, primary-ink, deck scale, Thai line-heights, theme name `panomete`, ≤10% green | Audit found brand tiers indistinguishable in charts (1.02–1.03:1), green-on-white failing (2.61:1), UI-sized deck text; no locked value changed — see [[03_style-guide]] §Versioning |
 
 ---
 

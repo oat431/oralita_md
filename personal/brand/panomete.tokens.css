@@ -1,5 +1,8 @@
-/* panomete · dark */
-:root {
+/* panomete · dark · v1.1 (2026-11-23)
+   Source of truth: 03_style-guide.md §3. Values carry units so this file works
+   as-is in CSS / HTML decks. Use with data-theme="panomete". */
+:root,
+[data-theme="panomete"] {
   --color-primary: #1FB854;
   --color-primary-content: #000000;
   --color-secondary: #1EB88E;
@@ -20,15 +23,26 @@
   --color-warning-content: #000000;
   --color-error: #FF5861;
   --color-error-content: #000000;
-  --radius-selector: 16;
-  --radius-field: 32;
-  --radius-box: 16;
-  --border-width: 1;
-  --spacing-1: 4;
-  --spacing-2: 8;
-  --spacing-3: 16;
-  --spacing-4: 24;
-  --spacing-5: 32;
-  --spacing-6: 48;
-  --spacing-7: 64;
+  --radius-selector: 1rem;   /* 16px */
+  --radius-field: 2rem;      /* 32px */
+  --radius-box: 1rem;        /* 16px */
+  --border: 1px;
+  --depth: 0;
+
+  /* Panomete extensions (not daisyUI tokens) */
+  --color-primary-ink: #15803D; /* brand green on light backgrounds (5.02:1 on white) */
+  --chart-1: #1FB854;
+  --chart-2: #5AA9E6;
+  --chart-3: #E0A23B;
+  --chart-4: #8B7CF6;
+  --chart-5: #F4A6C6;
+  --chart-6: #8C8F8E;
+
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 16px;
+  --spacing-4: 24px;
+  --spacing-5: 32px;
+  --spacing-6: 48px;
+  --spacing-7: 64px;
 }

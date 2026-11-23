@@ -1,13 +1,14 @@
 ---
 date: 2026-08-25
-version: "1.0"
+updated: 2026-11-23
+version: "1.1"
 status: Locked
 tags: [branding, visual-identity, color, typography, logo, panomete, locked]
 ---
 
 # Visual Identity — Panomete
 
-> Phase 2 of [[00_brand-roadmap]]. **Status: LOCKED 2026-08-25.** Requires [[01_brand-strategy]] (locked). All values verified — colors converted from OKLCH source, WCAG contrast tested, fonts confirmed on Google Fonts.
+> Phase 2 of [[00_brand-roadmap]]. **Status: LOCKED 2026-08-25 · v1.1 fixes 2026-11-23** (see [[03_style-guide]] §Versioning). Requires [[01_brand-strategy]] (locked). All values verified — colors converted from OKLCH source, WCAG contrast tested, fonts confirmed on Google Fonts.
 
 ## 1. Moodboard
 
@@ -26,6 +27,9 @@ Source: `daisyui@5/themes.css` v5.7.22 — `[data-theme=forest]`. OKLCH values c
 | Primary | brand recognition carrier | `primary` | `#1FB854` | 31, 184, 84 | 83, 0, 54, 28 | signature Panomete green |
 | Secondary | accents, highlights | `secondary` | `#1EB88E` | 30, 184, 142 | 84, 0, 23, 28 | teal-green |
 | Accent | secondary accent | `accent` | `#1FB8AB` | 31, 184, 171 | 83, 0, 7, 28 | cyan-teal |
+| Primary-ink | brand green on **light** backgrounds | `primary-ink` | `#15803D` | 21, 128, 61 | 84, 0, 52, 50 | 5.02:1 on white · light surfaces only, never on dark |
+
+> ⚠️ **Primary, secondary and accent share the same lightness** (contrast between them 1.02–1.03:1). They are UI accents, not a data palette — never use them to tell things apart (chart series, legend keys, map regions). Use the chart palette below.
 
 ### Neutral / Surface Colors
 
@@ -50,15 +54,48 @@ Source: `daisyui@5/themes.css` v5.7.22 — `[data-theme=forest]`. OKLCH values c
 ### Usage Ratio
 
 ```
-60% neutral (base-100/200/300 backgrounds)
-30% primary (brand green — CTAs, active states, key labels)
-10% secondary/accent (highlights, secondary actions)
+60% base (base-100/200/300 backgrounds)
+30% surfaces + text (neutral panels, base-content type, borders)
+≤10% brand green + secondary/accent (CTAs, active states, one key label/number)
 ```
+
+Green is the signal, not the paint. If more than ~10% of a slide or screen is saturated green, it stops being Understated.
+
+### Green ≠ "good"
+
+`primary` (#1FB854) and `success` (#00A96E) are close (1.17:1, ΔE 21.7). To keep "this is Panomete" and "this is OK" apart:
+
+- **Success is never shown by color alone** — always pair with a ✓ icon or a text label ("Passed", "Healthy").
+- **Never use `primary` to mean "good/positive"** in charts or infographics. Primary = brand / the thing in focus.
+- Never place `primary` and `success` side by side with different meanings.
+
+### Chart Palette (data-viz, categorical)
+
+| Order | Token | HEX | Contrast on base-100 | Name |
+| --- | --- | --- | --- | --- |
+| 1 | `chart-1` | `#1FB854` | 6.81:1 | green (= primary) |
+| 2 | `chart-2` | `#5AA9E6` | 6.98:1 | sky |
+| 3 | `chart-3` | `#E0A23B` | 7.96:1 | amber |
+| 4 | `chart-4` | `#8B7CF6` | 5.34:1 | violet |
+| 5 | `chart-5` | `#F4A6C6` | 9.41:1 | pink |
+| 6 | `chart-6` | `#8C8F8E` | 5.45:1 | gray (= "other" / de-emphasis) |
+
+- **Always assign in this order.** One series = `chart-1` only.
+- **Highlight pattern (default for Understated):** the one series that matters = `chart-1`, every other series = `chart-6` gray.
+- **Max 6 series.** More than 6 → merge the tail into "Other" (`chart-6`).
+- **Never use `secondary` / `accent` as data series** — they share luminance with primary (1.02–1.03:1) and read as one green.
+- **Never use status colors as series** unless the data literally *is* status (pass/warn/fail).
+- **Label directly** (end-of-line / on-bar labels) instead of a legend where possible. Never encode meaning by color alone.
+- **Grayscale / print:** the categorical colors are hue-separated, not lightness-separated (L* 59–71). For single-color print, use direct labels or patterns.
+- Verified: all ≥ 5.3:1 on `#1B1717`; minimum pairwise ΔE ≈ 19 under simulated deuteranopia (Machado 2009) — distinguishable, but direct labels still required.
+- Tuned for **dark backgrounds only**. A light-background chart palette is not defined yet (planned).
 
 ### Quality Gates
 
 - [x] Text on background passes WCAG AA: base-content/base-100 = 10.76:1 (AAA)
-- [x] Works in single-color print (grayscale test: all values have sufficient luminance separation)
+- [x] Surfaces vs content separate in grayscale (base / neutral / base-content have clear luminance steps)
+- [ ] ~~Brand tiers separate in grayscale~~ — **corrected v1.1:** primary/secondary/accent are 1.02–1.03:1 apart; they do NOT separate in grayscale. Never use them to distinguish data.
+- [x] Brand green on light backgrounds uses `primary-ink` #15803D (5.02:1 on white). `primary` on white = 2.61:1 → fails, never use it for text/marks on light.
 - [x] Distinct from common dev-tool palettes (green-forward, not blue)
 - [x] `base-content` on `primary` fails (1.58:1) — **use `primary-content` (black) on primary, never white text on green**
 
@@ -80,14 +117,21 @@ base-content:     oklch(83.768% 0.001 17.911)
 
 Two families: Sarabun (display + body) and JetBrains Mono (code/data). No third family.
 
-| Use | Font | Weight | Size / Line-height | Tracking | Color |
-| --- | --- | --- | --- | --- | --- |
-| H1 | Sarabun | 700 | 28px / 1.2 | -0.02em | primary |
-| H2 | Sarabun | 600 | 21px / 1.3 | 0 | base-content |
-| H3 | Sarabun | 600 | 17px / 1.4 | 0 | base-content |
-| Body | Sarabun | 400 | 14px / 1.6 | 0 | base-content |
-| Caption | Sarabun | 400 | 12px / 1.5 | 0 | base-content @ 70% opacity |
-| Mono / code | JetBrains Mono | 500 | 14px / 1.5 | 0 | secondary |
+**This is the UI / web scale** (dashboards, docs). Decks use a separate, larger scale — see [[03_style-guide]] §9.
+
+| Use | Font | Weight | Size | LH (Latin) | LH (Thai) | Tracking (Latin only) | Color |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| H1 | Sarabun | 700 | 28px | 1.2 | 1.5 | -0.02em | primary |
+| H2 | Sarabun | 600 | 21px | 1.3 | 1.5 | 0 | base-content |
+| H3 | Sarabun | 600 | 17px | 1.4 | 1.6 | 0 | base-content |
+| Body | Sarabun | 400 | 14px | 1.6 | 1.7 | 0 | base-content |
+| Caption | Sarabun | 400 | 12px | 1.5 | 1.7 | 0 | base-content @ 70% opacity (5.87:1) |
+| Mono / code | JetBrains Mono | 500 | 14px | 1.5 | — | 0 | secondary |
+
+**Thai rules:**
+- Use the **Thai LH** column whenever the text block contains Thai (mixed Thai/English counts as Thai). Stacked vowels + tone marks clip or collide at Latin line-heights; Thai body needs ~1.6–1.8.
+- **Never apply negative tracking to Thai.** `-0.02em` is for Latin headings and the wordmark only.
+- Emphasis in Thai = weight (600/700), not italic.
 
 **Web fallback stacks:**
 ```css
@@ -120,7 +164,7 @@ Minimum:   120px wide (digital) / 30mm (print)
 
 **Variants:**
 - Full color (on dark base-100): "Pano" #CAC9C9 + "mete" #1FB854
-- Reversed (on light): "Pano" #1B1717 + "mete" #1FB854
+- Reversed (on light): "Pano" #1B1717 + "mete" #15803D (`primary-ink`) — *v1.1: was #1FB854, which is 2.61:1 on white*
 - Single black: all #000 (for single-color print)
 - Favicon: "P" in primary green on base-100 background
 
