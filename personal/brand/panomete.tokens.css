@@ -1,4 +1,4 @@
-/* panomete · dark · v1.1 (2026-11-23)
+/* panomete · dark + light · v1.2 (2026-11-23)
    Source of truth: 03_style-guide.md §3. Values carry units so this file works
    as-is in CSS / HTML decks. Use with data-theme="panomete". */
 :root,
@@ -45,4 +45,27 @@
   --spacing-5: 32px;
   --spacing-6: 48px;
   --spacing-7: 64px;
+}
+
+/* Light variant — print, handouts, light decks. Brand hue unchanged; green = primary-ink. */
+[data-theme="panomete-light"] {
+  --color-primary: #15803D;          /* = primary-ink, 4.54–5.02:1 on light surfaces */
+  --color-primary-content: #FFFFFF;
+  --color-secondary: #1EB88E;        /* UI accent only, not text on light */
+  --color-secondary-content: #000C07;
+  --color-accent: #1FB8AB;           /* UI accent only, not text on light */
+  --color-accent-content: #010C0B;
+  --color-neutral: #DBECE6;
+  --color-neutral-content: #19362D;
+  --color-base-100: #FDFBFB;
+  --color-base-200: #F5F3F3;
+  --color-base-300: #E7E3E3;
+  --color-base-content: #1B1717;
+  --color-primary-ink: #15803D;
+  --chart-1: #15803D;
+  --chart-2: #3B8BC6;
+  --chart-3: #B37B03;
+  --chart-4: #8576EF;
+  --chart-5: #66305E;
+  --chart-6: #858786;
 }

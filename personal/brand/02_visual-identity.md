@@ -1,7 +1,7 @@
 ---
 date: 2026-08-25
 updated: 2026-11-23
-version: "1.1"
+version: "1.2"
 status: Locked
 tags: [branding, visual-identity, color, typography, logo, panomete, locked]
 ---
@@ -41,6 +41,20 @@ Source: `daisyui@5/themes.css` v5.7.22 — `[data-theme=forest]`. OKLCH values c
 | Base-200 | elevated surface | `base-200` | `#161212` | 22, 18, 18 | 0, 18, 18, 91 | darker |
 | Base-300 | borders / depth | `base-300` | `#110D0D` | 17, 13, 13 | 0, 24, 24, 93 | darkest |
 | Base-content | body text on base | `base-content` | `#CAC9C9` | 202, 201, 201 | 0, 0, 0, 21 | light warm gray |
+
+### Light Surfaces (print, handouts, light decks)
+
+Same warm hue as the dark bases (OKLCH h ≈ 18). Use only where [[06_deck-infographic]] calls for light (print is always light).
+
+| Token | HEX | Role | Contrast with `#1B1717` text |
+| --- | --- | --- | --- |
+| `light-base-100` | `#FDFBFB` | page background | 17.24:1 |
+| `light-base-200` | `#F5F3F3` | elevated surface / code box | 16.08:1 |
+| `light-base-300` | `#E7E3E3` | borders / dividers | 13.96:1 |
+| `light-base-content` | `#1B1717` | text (= dark base-100) | — |
+| `light-neutral` | `#DBECE6` | tinted panel (text `#19362D`, 10.67:1) | — |
+
+On light surfaces: brand green = `primary-ink` `#15803D` (4.54–5.02:1) · caption = text @ 70% (6.5:1) · charts = `chart-light-1..6` ([[05_data-viz]]).
 
 ### Status / Semantic Colors
 
@@ -88,7 +102,7 @@ Green is the signal, not the paint. If more than ~10% of a slide or screen is sa
 - **Label directly** (end-of-line / on-bar labels) instead of a legend where possible. Never encode meaning by color alone.
 - **Grayscale / print:** the categorical colors are hue-separated, not lightness-separated (L* 59–71). For single-color print, use direct labels or patterns.
 - Verified: all ≥ 5.3:1 on `#1B1717`; minimum pairwise ΔE ≈ 19 under simulated deuteranopia (Machado 2009) — distinguishable, but direct labels still required.
-- Tuned for **dark backgrounds only**. A light-background chart palette is not defined yet (planned).
+- Tuned for **dark backgrounds**. Light backgrounds use `chart-light-1..6`: `#15803D` · `#3B8BC6` · `#B37B03` · `#8576EF` · `#66305E` · `#858786` — ramps and chart anatomy in [[05_data-viz]].
 
 ### Quality Gates
 

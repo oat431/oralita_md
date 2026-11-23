@@ -1,7 +1,7 @@
 ---
 date: 2026-08-25
 updated: 2026-11-23
-version: "1.1"
+version: "1.2"
 status: Locked
 tags: [branding, process, checklist, panomete, personal-use]
 ---
@@ -51,19 +51,23 @@ tags: [branding, process, checklist, panomete, personal-use]
 
 When starting ANY new Panomete surface:
 
-- [ ] Open [[03_style-guide]] first
+- [ ] Open [[00_README]] first (read order + hard rules), then [[03_style-guide]]
 - [ ] Use the CSS variables from §3 with `data-theme="panomete"` (`forest` only as a no-custom-CSS fallback)
 - [ ] Load fonts from §4
 - [ ] Follow §9 for the surface type (web UI, presentation, API docs) — decks use the §9 deck scale, not the UI scale
 - [ ] Charts use the chart palette (`chart-1..6`), never primary/secondary/accent as series
 - [ ] Text contains Thai → use Thai line-heights, no negative tracking
-- [ ] Light background → brand green = `primary-ink` #15803D
+- [ ] Light background → brand green = `primary-ink` #15803D, surfaces `light-base-*`, charts `chart-light-*`
+- [ ] Deck / infographic → layout from [[06_deck-infographic]]; charts/diagrams from [[05_data-viz]]
+- [ ] Copy with Thai → 03 §5 bilingual rules
 - [ ] If a new component state is needed, use status tokens — don't invent new colors
 - [ ] If a new animal submark is needed, draw it in Penpot on 24×24 grid
 
 ### E. Asset Creation (📋 Planned, not urgent)
 
+- [x] Golden samples: deck slide + social infographic (`assets/samples/`)
 - [ ] Draw 6 animal submark SVGs in Penpot (🦉🐑🐜🐷🐿️🦌)
+- [ ] PowerPoint theme file (`.potx`) from 03 §9 + 06 Part A
 - [ ] Export wordmark as SVG (Sarabun 700 typeset)
 - [ ] Create favicon set (16/32/180/512px)
 - [ ] Build a daisyUI custom theme file (`panomete` theme = forest values)
@@ -101,9 +105,12 @@ BACKGROUND: #1B1717  ·  TEXT: #CAC9C9  ·  BRAND: #1FB854 (≤10% of area)
 ON LIGHT:  brand green = #15803D (primary-ink) — never #1FB854 on white
 ACCENTS:   #1EB88E (secondary)  ·  #1FB8AB (accent) — UI only, never chart series
 CHARTS:    #1FB854 · #5AA9E6 · #E0A23B · #8B7CF6 · #F4A6C6 · #8C8F8E (in order; highlight = 1st, rest = gray)
+LIGHT:     bg #FDFBFB · surface #F5F3F3 · border #E7E3E3 · text #1B1717 · charts #15803D #3B8BC6 #B37B03 #8576EF #66305E #858786
 STATUS:    success #00A96E · warning #FFBE00 · error #FF5861 · info #00B5FF (always + icon/text)
 FONT:      Sarabun (body/headings)  ·  JetBrains Mono (code)  ·  Thai LH 1.5 headings / 1.7 body, no negative tracking
-DECK:      1920×1080 · title 36pt/72px · body ≥24pt/48px · code 20pt/40px · margin 96px
+DECK:      1920×1080 · title 36pt/72px · body ≥24pt/48px · code 20pt/40px · margin 96px · 9 slide types (06)
+INFOGRAPHIC: 1080×1350 / 1080×1920 / 1200×630 dark · A4 print light · one message · source line
+DATES:     ISO 2026-11-23 (CE) · Arabic digits · weight not italic
 GRID:      8pt spacing  ·  12-col / 24px gutter  ·  max 1200px
 RADIUS:    selector 1rem · field 2rem · box 1rem · border 1px · flat (no shadows)
 IMAGERY:   none — type + color + data viz only

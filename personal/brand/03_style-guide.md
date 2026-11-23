@@ -1,14 +1,14 @@
 ---
 date: 2026-08-25
 updated: 2026-11-23
-version: "1.1"
+version: "1.2"
 status: Locked
 tags: [branding, style-guide, ci-manual, panomete, locked]
 ---
 
 # Panomete Style Guide (CI Manual)
 
-> Phase 3 of [[00_brand-roadmap]]. **Status: LOCKED 2026-08-25 · v1.1 fixes 2026-11-23.** Turns strategy ([[01_brand-strategy]]) + identity ([[02_visual-identity]]) into ONE reference anyone can follow without asking a designer. This is the document you open before starting any Panomete surface.
+> Phase 3 of [[00_brand-roadmap]]. **Status: LOCKED 2026-08-25 · v1.1 fixes + v1.2 additions 2026-11-23.** Start at [[00_README]]. Turns strategy ([[01_brand-strategy]]) + identity ([[02_visual-identity]]) into ONE reference anyone can follow without asking a designer. This is the document you open before starting any Panomete surface.
 
 ---
 
@@ -17,8 +17,8 @@ tags: [branding, style-guide, ci-manual, panomete, locked]
 | Field | Value |
 | --- | --- |
 | **Brand** | Panomete |
-| **Version** | 1.1 |
-| **Date** | 2026-08-25 (v1.1: 2026-11-23) |
+| **Version** | 1.2 |
+| **Date** | 2026-08-25 (v1.1 + v1.2: 2026-11-23) |
 | **Owner** | Sahachan (`flowero`) |
 | **Mission** | Build a personal design system so every project ships with zero visual deliberation. |
 | **Scope** | All surfaces under `*.panomete.com`, all knowledge-base decks, all project documentation. |
@@ -95,6 +95,20 @@ Format: vector SVG on 24×24 grid, single-color, on neutral (#19362D) tile. Draw
 | `neutral` | `#19362D` | 25, 54, 45 | 54, 0, 17, 79 | Unsaturated UI panels |
 | `neutral-content` | `#CDD3D1` | 205, 211, 209 | 3, 0, 1, 17 | Text on neutral |
 
+### Light Surfaces (print, handouts, light decks)
+
+Same warm hue as the dark bases (OKLCH h ≈ 18). Use only where [[06_deck-infographic]] calls for light (print is always light).
+
+| Token | HEX | Role | Contrast with `#1B1717` text |
+| --- | --- | --- | --- |
+| `light-base-100` | `#FDFBFB` | page background | 17.24:1 |
+| `light-base-200` | `#F5F3F3` | elevated surface / code box | 16.08:1 |
+| `light-base-300` | `#E7E3E3` | borders / dividers | 13.96:1 |
+| `light-base-content` | `#1B1717` | text (= dark base-100) | — |
+| `light-neutral` | `#DBECE6` | tinted panel (text `#19362D`, 10.67:1) | — |
+
+On light surfaces: brand green = `primary-ink` `#15803D` (4.54–5.02:1) · caption = text @ 70% (6.5:1) · charts = `chart-light-1..6` ([[05_data-viz]]).
+
 ### Status Colors
 
 | Token | HEX | Content | Contrast | WCAG |
@@ -133,7 +147,7 @@ Format: vector SVG on 24×24 grid, single-color, on neutral (#19362D) tile. Draw
 - **Label directly** (end-of-line / on-bar labels) instead of a legend where possible. Never encode meaning by color alone.
 - **Grayscale / print:** the categorical colors are hue-separated, not lightness-separated (L* 59–71). For single-color print, use direct labels or patterns.
 - Verified: all ≥ 5.3:1 on `#1B1717`; minimum pairwise ΔE ≈ 19 under simulated deuteranopia (Machado 2009) — distinguishable, but direct labels still required.
-- Tuned for **dark backgrounds only**. A light-background chart palette is not defined yet (planned).
+- Tuned for **dark backgrounds**. Light backgrounds use `chart-light-1..6`: `#15803D` · `#3B8BC6` · `#B37B03` · `#8576EF` · `#66305E` · `#858786` — sequential/diverging ramps and chart anatomy in [[05_data-viz]].
 
 ### CSS Variables (daisyUI v5)
 
@@ -175,6 +189,7 @@ Format: vector SVG on 24×24 grid, single-color, on neutral (#19362D) tile. Draw
   --chart-4: #8B7CF6;
   --chart-5: #F4A6C6;
   --chart-6: #8C8F8E;
+  /* light surfaces + light charts: see panomete.tokens.css [data-theme="panomete-light"] */
 }
 ```
 
@@ -224,6 +239,18 @@ font-family: 'JetBrains Mono', 'SF Mono', monospace;
 
 **Tone by context:** Status page = terse, data-first · Presentation = slightly more narrative, still technical · Error message = clear cause + action, no blame.
 
+### Writing in Thai / bilingual
+
+| Topic | Rule |
+| --- | --- |
+| Language mix | Thai sentences may keep English tech terms in Latin script (`deploy`, `API`, `Docker`) — don't transliterate (ไม่เขียน "ดีพลอย"). Product/code names never translated. |
+| Spacing | One space between Thai and Latin/number runs: "ใช้ Docker 3 ตัว". Thai has no full stops; use a space between clauses. |
+| Dates | **Default CE, ISO in data:** `2026-11-23`. Prose: "23 Nov 2026" / "23 พ.ย. 2026". Use BE (พ.ศ. 2569) only for Thai formal/official audiences — and then label it "พ.ศ.". Never mix CE and BE in one document. |
+| Numbers | Arabic digits only (no Thai digits ๑๒๓). Thousands separator comma: `12,450`. Units with a space: `42 ms`, `3.2 GB`, `120 บาท` or `฿120`. |
+| Emphasis | Weight (600/700), never italic (Thai italics are synthesized and ugly). No underline except links. |
+| Line breaks | Thai has no word spaces — check every heading/label for words broken mid-word; insert manual breaks (`<wbr>` / soft return) at word boundaries. |
+| Tone | Same voice in both languages: short, direct, no hype. Thai: polite-neutral, no ครับ/ค่ะ on slides; avoid ภาษาวัยรุ่น and marketing words ("สุดปัง", "ปฏิวัติ"). |
+
 ---
 
 ## 6. Imagery & Photography
@@ -265,7 +292,8 @@ font-family: 'JetBrains Mono', 'SF Mono', monospace;
 | **Web/product UI** | daisyUI components with forest theme tokens. Buttons = primary/secondary/accent. States use status colors.                 |
 | **Social**         | Animal submark as avatar. Forest palette.                                                                                  |
 | **Email**          | Dark background (#1B1717) not recommended for email — use reversed wordmark on white.                                      |
-| **Presentations**  | Dark slides (#1B1717), Sarabun headings, JetBrains Mono for code/diagrams. Deck type scale + chart palette below. |
+| **Presentations**  | Dark slides (#1B1717), Sarabun headings, JetBrains Mono for code/diagrams. Deck type scale below; layouts + slide types in [[06_deck-infographic]]. |
+| **Infographics**   | Canvases, structure and modules in [[06_deck-infographic]] Part B. Print = light surfaces. |
 | **API docs**       | daisyUI forest theme. Code blocks in JetBrains Mono. Status indicators use info/success/warning/error tokens.              |
 
 ### Presentation (Deck) Spec
@@ -297,7 +325,9 @@ Safe margin 48 pt / 96 px on all sides. Dark slides by default.
 
 | Asset | Location | Format |
 | --- | --- | --- |
-| Color tokens (CSS) | This document §3 · `panomete.tokens.css` (same values, with units) | CSS variables |
+| Color tokens (CSS) | This document §3 · `panomete.tokens.css` (same values, with units; `panomete` + `panomete-light`) | CSS variables |
+| Agent token file | `DESIGN.md` (Google DESIGN.md format, derived from this doc) | YAML + MD |
+| Golden samples | `assets/samples/` (HTML source + PNG) | HTML / PNG |
 | daisyUI theme CSS | `https://cdn.jsdelivr.net/npm/daisyui@5/themes.css` | CDN |
 | Font (Sarabun) | `https://fonts.google.com/specimen/Sarabun` | TTF/WOFF2 |
 | Font (JetBrains Mono) | `https://fonts.google.com/specimen/JetBrains+Mono` | TTF/WOFF2 |
@@ -333,6 +363,20 @@ Changelog (fixes only — no locked brand value changed):
  7. panomete.tokens.css: values now carry units (unitless values were ignored by browsers).
  8. Usage ratio corrected to ≤10% brand green (30% contradicted "Understated / Quiet").
  9. Corrected false grayscale quality gate in 02.
+```
+
+```markdown
+Version: 1.2   Date: 2026-11-23
+Changed by: UX (designer agent) + Sahachan
+Sections touched: §3 Color (light surfaces), §5 Voice (Thai/bilingual), §9, §10 · new files 00_README, 05_data-viz, 06_deck-infographic, DESIGN.md, assets/samples/
+Changelog (additions — no locked value changed):
+ 1. 00_README.md: AI entry point — read order, precedence, hard rules, anti-pattern list.
+ 2. 05_data-viz.md: palette-by-data-type, light chart palette, sequential + diverging ramps, chart anatomy, Mermaid theme.
+ 3. 06_deck-infographic.md: deck canvas/grid/footer, 9 slide types, light deck variant; infographic canvases, type scale, structure, modules.
+ 4. Light surface tokens (light-base-100/200/300, light-neutral) + data-theme="panomete-light".
+ 5. Thai/bilingual writing rules (dates CE/ISO default, numbers, spacing, emphasis).
+ 6. DESIGN.md (derived, linted) + golden sample slide and infographic.
+Sync rule: when a value changes here, update tokens.css, DESIGN.md and 04 quick card in the same commit.
 ```
 
 ---
