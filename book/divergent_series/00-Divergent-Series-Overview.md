@@ -25,7 +25,7 @@ The series is worth your time because it keeps raising the stakes of that one id
 | [[04-Four-A-Divergent-Collection]] | Four: A Divergent Collection | 2014 | 304 pp | Tobias | Prequel stories: how Tobias Eaton became Four, and what he saw before Tris jumped |
 | [[05-We-Can-Be-Mended]] | We Can Be Mended | 2018 | 29 pp | Tobias | The quiet epilogue: grief, healing, and a second chance five years later |
 
-Character companions: [[06-Tris-Prior]] (the protagonist's full arc), [[07-Tobias-Eaton]] (Four, from both sides of the trilogy), [[08-Supporting-Characters]] (the ensemble: Caleb, Peter, Christina, Will, Jeanine, Evelyn, Marcus, Uriah, Tori, Natalie, Johanna).
+Character companions: [[06-Tris-Prior]] (the protagonist's full arc), [[07-Tobias-Eaton]] (Four, from both sides of the trilogy), [[08-Supporting-Characters]] (the ensemble: Caleb, Peter, Christina, Will, Jeanine, Evelyn, Marcus, Uriah, Tori, Natalie, Johanna). Reader reflection (ภาษาไทย): [[09-Book-Report-TH]] (book report in Thai: memorable quotes, lessons, and the dystopian system analyzed).
 
 ## How the Story Fits Together
 
