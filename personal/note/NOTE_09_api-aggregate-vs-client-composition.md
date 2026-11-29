@@ -116,7 +116,7 @@ There is no global answer. There is a point on a spectrum, chosen per read path:
 | **L1** | Resource + shallow expansion (`?include=`, sparse fieldsets) | One resource plus a bounded, uniform set of related data; many consumers want different slices | `GET /orders/{id}?include=items,customer` |
 | **L2** | Purpose-built use-case endpoint | Screen-shaped read, single consumer, coherent snapshot required | `GET /checkout/{cartId}/summary` |
 | **L3** | BFF per client face | Multiple clients need *different* aggregates of the same domain | `/bff/web/...` vs `/bff/mobile/...` |
-| **L4** | GraphQL / query language | Many unpredictable clients, genuinely unknown shapes | See [[when-not-to-use-graphql]] |
+| **L4** | GraphQL / query language | Many unpredictable clients, genuinely unknown shapes | See [[NOTE_07_when-not-to-use-graphql]] |
 
 Note what L1 does and does not authorize. `?include=pricing,inventory` is fine. `?include=pricing,inventory,promos&promoScope=user&expandDepth=2&flatten=true` is you **building a query language by accident** — badly, with no schema, no cost analysis, and no depth limit. The moment an aggregate endpoint accumulates conditionals, you've re-derived the case for GraphQL or for fixing your boundaries. Stop and pick one deliberately.
 
@@ -210,11 +210,11 @@ GET  /inventory?skus=a,b,c              → optional freshness refresh, tiny pay
 - **Partial failure is mandatory, not optional.** Four hard synchronous dependencies at 99.9% yield 99.60% — 172 minutes/month. Per-section `asOf`/`status`/degraded rendering buys the availability back and makes the aggregate strictly better than four client calls.
 - Composition belongs to whoever owns the **invariant**. The frontend composes presentation, never consistency — and never the transaction boundary. Read aggregation ≠ write aggregation: writes follow the domain aggregate, not the screen.
 - The forgotten winners: **batch/multi-get** for collection N+1, **materialized views / CQRS read models** so the join moves from request time to write time, **per-section TTLs**, and **field selection** for god DTOs.
-- Every parameter you add to an aggregate endpoint is a step toward re-inventing GraphQL badly — no schema, no cost analysis, no depth limits. Past ~2 params or any conditional, choose deliberately: fix the boundaries, add a BFF, or adopt GraphQL ([[when-not-to-use-graphql]]).
+- Every parameter you add to an aggregate endpoint is a step toward re-inventing GraphQL badly — no schema, no cost analysis, no depth limits. Past ~2 params or any conditional, choose deliberately: fix the boundaries, add a BFF, or adopt GraphQL ([[NOTE_07_when-not-to-use-graphql]]).
 
 ## Links
 
 - Checklist gap this explains: `swe-knowledge/checklist/api-checklist/api.md` §4 "API Design" (swe-knowledge vault) — covers versioning, caching, pagination; says nothing about response granularity
 - Related: `swe-knowledge/checklist/microservice-checklist/api-gateway.md` — gateway-level aggregation and KrakenD as a BFF option (§ "KrakenD")
-- Related decision note: [[when-not-to-use-graphql]] — the same axis (predictable shapes ⇒ thin/typed endpoints; unpredictable shapes ⇒ client-driven queries)
-- Related decision note: [[monolith-first-decision]] — same pattern: cross-context composition inside one deployable/service is a distributed monolith, whatever the transport
+- Related decision note: [[NOTE_07_when-not-to-use-graphql]] — the same axis (predictable shapes ⇒ thin/typed endpoints; unpredictable shapes ⇒ client-driven queries)
+- Related decision note: [[NOTE_06_monolith-first-decision]] — same pattern: cross-context composition inside one deployable/service is a distributed monolith, whatever the transport

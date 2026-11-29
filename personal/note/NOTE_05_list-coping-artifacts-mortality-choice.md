@@ -5,7 +5,7 @@ tags: [meta-learning, culture, psychology, curation, list-culture, mortality, ch
 # List Coping Artifacts: What Else Is Like "Before You Die" Lists?
 
 > **Created:** 2026-09-24
-> **Why this note exists:** Follow-up to [[why-100-before-you-die-lists-exist]]. That note explains *why* the genre exists (death anxiety + choice overload). This note maps **what else shares the same roots**: a family of artifacts, from ancient to digital, that all do one job: turn something unbounded (life, infinity of options) into something bounded (a list you can hold).
+> **Why this note exists:** Follow-up to [[NOTE_04_why-100-before-you-die-lists-exist]]. That note explains *why* the genre exists (death anxiety + choice overload). This note maps **what else shares the same roots**: a family of artifacts, from ancient to digital, that all do one job: turn something unbounded (life, infinity of options) into something bounded (a list you can hold).
 > **Sources:** Research via web search (2026-09-24); references at the bottom.
 
 ## TL;DR
@@ -59,7 +59,7 @@ Eco's formulation from note 1 covers both roots at once: *"What does culture wan
 | Life review therapy | A | The life narrative | Structured reminiscence; Butler 1963 | ScienceDirect review |
 | To-do lists / GTD | B | Today's obligations | Externalize tasks; release the open loop | Allen (GTD); Zeigarnik |
 | Checklists (aviation, surgery) | B | Expert blind spots | Fixed sequence beats memory under complexity | Gawande 2009 |
-| Shortlists / rankings (IMDb Top 250, "100 X") | B | A whole domain | Outsourced judgment: someone already ranked it | see [[why-100-before-you-die-lists-exist]] |
+| Shortlists / rankings (IMDb Top 250, "100 X") | B | A whole domain | Outsourced judgment: someone already ranked it | see [[NOTE_04_why-100-before-you-die-lists-exist]] |
 | Streaming watchlist / queue | B | Tonight's choice | Pre-saved queue ends 10+ minutes of browsing | Nielsen/Gracenote |
 | Gaming backlog | B | Future leisure | Buying = insurance against boredom; often guilt instead | ADVFN 2025; r/GameDeals threads |
 | Tsundoku (積読) | B | Unread knowledge | Pile of bought-but-unread books | Engoo; Toppa |
@@ -142,7 +142,7 @@ Rules of thumb:
 
 ## Knowledge Connections
 
-- [[why-100-before-you-die-lists-exist]]: the parent note; this is its taxonomy extended to sibling artifacts.
+- [[NOTE_04_why-100-before-you-die-lists-exist]]: the parent note; this is its taxonomy extended to sibling artifacts.
 - [[02_root-of-all-knowledge]]: bounded enumeration is one of the deep answers to "what is worth knowing/doing", the same move as canon-formation.
 - [[03_knowledge-communication]]: every list is a compression protocol for expert judgment; Branch C is that protocol weaponized.
 

@@ -81,4 +81,4 @@ If you see these, you paid microservice costs for monolith outcomes. The fix is 
 ## Links
 
 - Checklists this frames: `swe-knowledge/checklist/release-checklist/Microservice Launch.md`, `swe-knowledge/checklist/microservice-checklist/` (swe-knowledge vault)
-- Related decision note: [[when-not-to-use-graphql]] — same pattern: adopt the heavier architecture only when a concrete force demands it
+- Related decision note: [[NOTE_07_when-not-to-use-graphql]] — same pattern: adopt the heavier architecture only when a concrete force demands it

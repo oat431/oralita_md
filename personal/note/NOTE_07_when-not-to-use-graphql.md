@@ -71,4 +71,4 @@ You don't choose once, globally:
 ## Links
 
 - Checklist item this explains: `swe-knowledge/checklist/api-checklist/api.md` §4 "API Design" (swe-knowledge vault)
-- Related decision note: [[monolith-first-decision]] — same pattern: the architecture must follow the problem, not the fashion
+- Related decision note: [[NOTE_06_monolith-first-decision]] — same pattern: the architecture must follow the problem, not the fashion
