@@ -183,7 +183,7 @@ All values live in `config.yml`; defaults below.
 | **4. Scheduler** | Cron / Task Scheduler / Hermes cronjob registration + notification | 15 min |
 | **5. Publish** | Public repo, seed-test CI, first external user onboards with their own story | - |
 
-Phase 3 is what turns *a personal automation* into *a template everyone clones*: the reference instance (Sahachan's profile, JobsDB, Thailand market) becomes the filled example in `profile/_template/`, and the repo ships with no personal data in the engine or state.
+Phase 3 is what turns *a personal automation* into *a template everyone clones*: the reference instance (Panomete's profile, JobsDB, Thailand market) becomes the filled example in `profile/_template/`, and the repo ships with no personal data in the engine or state.
 
 ---
 
@@ -221,6 +221,6 @@ Eight checklist sections instantiated in a repo a stranger can clone. That's the
 ## Links
 
 - Checklists: [[loop-engineering]], [[graph-engineering]], [[general-agents-driven]]
-- Reference instance: `F:\projects\sahachan_resume\` (yamlresume chain: `resume.yml` -> `build.sh` -> `patch_tex.py` -> xelatex -> PDF) + `F:\obsidian_note\interview-preparation\career\` (the profile that seeds `profile/_template/`'s filled example)
+- Reference instance: `F:\projects\panomete_resume\` (yamlresume chain: `resume.yml` -> `build.sh` -> `patch_tex.py` -> xelatex -> PDF) + `F:\obsidian_note\interview-preparation\career\` (the profile that seeds `profile/_template/`'s filled example)
 - Tool: [yamlresume.dev](https://yamlresume.dev/) - resume-as-code, YAML -> LaTeX/DOCX/HTML/PDF
 - Runtime: any scheduler - cron, Windows Task Scheduler, Hermes `cronjob` + `web_search`

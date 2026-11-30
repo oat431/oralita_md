@@ -13,7 +13,7 @@ tags: [branding, strategy, positioning, panomete, locked]
 
 | Question | Answer |
 | --- | --- |
-| Who is it for? | **Myself (Sahachan / `flowero`).** A software engineer building personal projects and knowledge-base decks. Not a consumer audience. |
+| Who is it for? | **Myself (Panomete / `flowero`).** A software engineer building personal projects and knowledge-base decks. Not a consumer audience. |
 | What problem do we solve best? | **Eliminate second-guessing.** Every project under Panomete picks colors, type, and components without deliberation — the system is pre-decided. |
 | Where do they meet the brand? | Homelab web dashboards (`*.panomete.com`), API docs, status pages, Obsidian knowledge-base decks, PowerPoint presentations. |
 

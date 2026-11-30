@@ -90,4 +90,4 @@ Match these before inventing anything. HTML source is reusable as a template.
 
 ---
 
-Owner: Sahachan (`flowero`) · Version 1.2 · 2026-11-23 · changelog in [[03_style-guide]] §Versioning
+Owner: Panomete (`flowero`) · Version 1.2 · 2026-11-23 · changelog in [[03_style-guide]] §Versioning

@@ -1,4 +1,4 @@
-# Personal Computer Audit: `SAHACHAN-LAPTOP`
+# Personal Computer Audit: `PANOMETE-LAPTOP`
 
 > **Date:** 2026-09-03 (UTC+7)
 > **Checklist:** [[Personal-Computer-Checklist]]

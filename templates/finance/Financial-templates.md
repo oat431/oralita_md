@@ -1,6 +1,6 @@
 # 💰 Financial Tracker — Excel Templates
 
-> **For:** Panomete | **Income:** 32,000 THB/month
+> **For:** Panomete | **Income:** XX,XXX THB/month
 > 
 > Copy these templates into Excel exactly as written. All formulas are ready to use.
 
@@ -105,9 +105,9 @@ For Column B (Category):
 
 | A (Month) | B (Income) | C (Expenses) | D (Surplus) | E (Savings Rate) | F (Cumulative) |
 |-----------|------------|--------------|-------------|------------------|----------------|
-| 2025-01 | 32,000 | `=SUMIF(DailyTracker!A:A,">="&DATE(2025,1,1),DailyTracker!D:D)-SUMIF(DailyTracker!A:A,">"&DATE(2025,2,1),DailyTracker!D:D)` | `=B2-C2` | `=D2/B2` | `=D2` |
-| 2025-02 | 32,000 | *(same pattern)* | `=B3-C3` | `=D3/B3` | `=F2+D3` |
-| 2025-03 | 32,000 | *(same pattern)* | `=B4-C4` | `=D4/B4` | `=F3+D4` |
+| 2025-01 | XX,XXX | `=SUMIF(DailyTracker!A:A,">="&DATE(2025,1,1),DailyTracker!D:D)-SUMIF(DailyTracker!A:A,">"&DATE(2025,2,1),DailyTracker!D:D)` | `=B2-C2` | `=D2/B2` | `=D2` |
+| 2025-02 | XX,XXX | *(same pattern)* | `=B3-C3` | `=D3/B3` | `=F2+D3` |
+| 2025-03 | XX,XXX | *(same pattern)* | `=B4-C4` | `=D4/B4` | `=F3+D4` |
 
 ### Simplified Version (Manual Entry)
 
@@ -115,9 +115,9 @@ If the SUMIF dates are too complex, use this simpler approach:
 
 | A (Month) | B (Income) | C (Expenses) | D (Surplus) | E (Savings Rate) | F (Cumulative) |
 |-----------|------------|--------------|-------------|------------------|----------------|
-| 2025-01 | 32,000 | 18,500 | `=B2-C2` | `=D2/B2` | `=D2` |
-| 2025-02 | 32,000 | 19,200 | `=B3-C3` | `=D3/B3` | `=F2+D3` |
-| 2025-03 | 32,000 | 17,800 | `=B4-C4` | `=D4/B4` | `=F3+D4` |
+| 2025-01 | XX,XXX | 18,500 | `=B2-C2` | `=D2/B2` | `=D2` |
+| 2025-02 | XX,XXX | 19,200 | `=B3-C3` | `=D3/B3` | `=F2+D3` |
+| 2025-03 | XX,XXX | 17,800 | `=B4-C4` | `=D4/B4` | `=F3+D4` |
 
 *Just copy the total expenses from Sheet 2 each month.*
 

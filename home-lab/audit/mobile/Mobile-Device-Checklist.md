@@ -4,7 +4,7 @@ tags: [mobile, android, moc, checklist]
 
 # Mobile Device Checklist
 
-Audit index for the user's Android phone: **Xiaomi Redmi Note 14 Pro+ 5G (24115RA8EG, HyperOS)**, audited from SAHACHAN-LAPTOP via ADB. Mirrors the [[Personal-Computer-Checklist]] conventions: dated snapshot notes, real command output as evidence, findings tracked as R# rows with outcomes.
+Audit index for the user's Android phone: **Xiaomi Redmi Note 14 Pro+ 5G (24115RA8EG, HyperOS)**, audited from PANOMETE-LAPTOP via ADB. Mirrors the [[Personal-Computer-Checklist]] conventions: dated snapshot notes, real command output as evidence, findings tracked as R# rows with outcomes.
 
 > **Tooling prerequisite:** platform-tools installed at `C:\Users\Admin\platform-tools\` + phone-side USB debugging, see [[ADB-Mobile-Audit-Manual]] (install and USB-debugging enablement are **user-executed manually**, high-risk boundary).
 

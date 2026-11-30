@@ -19,7 +19,7 @@ tags: [branding, style-guide, ci-manual, panomete, locked]
 | **Brand** | Panomete |
 | **Version** | 1.2 |
 | **Date** | 2026-08-25 (v1.1 + v1.2: 2026-11-23) |
-| **Owner** | Sahachan (`flowero`) |
+| **Owner** | Panomete (`flowero`) |
 | **Mission** | Build a personal design system so every project ships with zero visual deliberation. |
 | **Scope** | All surfaces under `*.panomete.com`, all knowledge-base decks, all project documentation. |
 | **Who must follow** | Myself, and any tool/agent building Panomete surfaces. |
@@ -336,7 +336,7 @@ Safe margin 48 pt / 96 px on all sides. Dark slides by default.
 
 **Naming convention:** `panomete-<asset>-<variant>.<ext>` (e.g. `panomete-wordmark-fullcolor.svg`)
 
-**Exception approval:** Sahachan (`flowero`)
+**Exception approval:** Panomete (`flowero`)
 
 ---
 
@@ -344,14 +344,14 @@ Safe margin 48 pt / 96 px on all sides. Dark slides by default.
 
 ```markdown
 Version: 1.0   Date: 2026-08-25
-Changed by: UX (designer agent) + Sahachan
+Changed by: UX (designer agent) + Panomete
 Sections touched: ALL (initial lock)
 Changelog: Initial locked version. Strategy compressed, visual identity built from daisyUI forest theme v5.7.22 source values, all WCAG-verified.
 ```
 
 ```markdown
 Version: 1.1   Date: 2026-11-23
-Changed by: UX (designer agent) + Sahachan
+Changed by: UX (designer agent) + Panomete
 Sections touched: §2 Logo, §3 Color, §4 Typography, §6 Imagery, §9 Presentations, §10 Assets (+ 02, 04, tokens.css, palette preview)
 Changelog (fixes only — no locked brand value changed):
  1. Chart series no longer use primary/secondary/accent (1.02–1.03:1 apart = indistinguishable). Added 6-color chart palette (chart-1..6).
@@ -367,7 +367,7 @@ Changelog (fixes only — no locked brand value changed):
 
 ```markdown
 Version: 1.2   Date: 2026-11-23
-Changed by: UX (designer agent) + Sahachan
+Changed by: UX (designer agent) + Panomete
 Sections touched: §3 Color (light surfaces), §5 Voice (Thai/bilingual), §9, §10 · new files 00_README, 05_data-viz, 06_deck-infographic, DESIGN.md, assets/samples/
 Changelog (additions — no locked value changed):
  1. 00_README.md: AI entry point — read order, precedence, hard rules, anti-pattern list.

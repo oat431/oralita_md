@@ -4,7 +4,7 @@ tags: [personal-computer, moc, checklist]
 
 # Personal Computer Checklist
 
-> Index of personal computer audits for `SAHACHAN-LAPTOP` (Acer Nitro ANV15-41, Tailscale 100.90.67.14, LAN 192.168.1.123).
+> Index of personal computer audits for `PANOMETE-LAPTOP` (Acer Nitro ANV15-41, Tailscale 100.90.67.14, LAN 192.168.1.123).
 > Each audit is a dated snapshot; compare consecutive ones to see drift.
 
 ## Audit Log

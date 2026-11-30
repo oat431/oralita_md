@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚔️ {{Display Name}} <!-- e.g. Sahachan "Oralita" Tippimwong -->
+# ⚔️ {{Display Name}} <!-- e.g. Panomete "Oralita" -->
 
 ### *{{Role}} · {{Specialization}} · Level {{N}}* <!-- e.g. Software Engineer · Full Stack · Level 3 -->
 

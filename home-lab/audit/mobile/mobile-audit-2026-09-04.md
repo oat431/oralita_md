@@ -4,7 +4,7 @@ tags: [mobile, android, audit, redmi]
 
 # Mobile Audit: Redmi Note 14 Pro+ 5G (24115RA8EG)
 
-> **Date:** 2026-09-04 (18:30 SEAST) · audited from SAHACHAN-LAPTOP via ADB (platform-tools 37.0.1)
+> **Date:** 2026-09-04 (18:30 SEAST) · audited from PANOMETE-LAPTOP via ADB (platform-tools 37.0.1)
 > **Checklist:** [[Mobile-Device-Checklist]] · **Method:** [[ADB-Mobile-Audit-Manual]] §5
 > **Status:** 🟡 Complete (adb sections), manual on-phone checks ⏳ pending user verification, post-audit hardening ⏳ pending
 

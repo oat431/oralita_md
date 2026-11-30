@@ -26,7 +26,7 @@ Two conclusions:
 | 2026-08-24 → 08-30 | W9 — flu-A, skipped (legit sick week) |
 | 2026-08-31 | Phase 3 (W10–12) designed: flu re-entry, monthly gym membership |
 | 08-31 → 09-20 | W10–12 — **no session logged in any file. Program never ran.** |
-| → 2026-10-24 | Relocation: new job, Family Park condo (Lat Phrao 48), new gym WE Fitness Society (Esplanade Ratchada). First contact since Aug. |
+| → 2026-10-24 | Relocation: new job, Oralita Sleep Place, new gym WE Fitness Society (Esplanade Ratchada). First contact since Aug. |
 
 ## Detraining Math — ~9 Weeks Off
 
@@ -82,7 +82,7 @@ Asked 2026-10-24 via chat — answers received:
 | Home equipment | **None moved — gym-only from now on** |
 | Health | No injuries; blood panel values to be provided (reported normal) |
 
-**Recon notes (coach, 2026-10-24):** WE Fitness Esplanade Ratchada — 3 floors, free weights + machines + cardio; hours Mon–Fri 06:00–22:00, Sat–Sun 08:00–22:00; ~71 m from MRT Thailand Cultural Centre. Condo→gym road distance **5.2 km** (walk ≈ 65–75 min one-way — occasional LISS option, not a commute). Family Park condo itself has a pool + small fitness room (equipment unverified — possible easy-cardio fallback).
+**Recon notes (coach, 2026-10-24):** WE Fitness Esplanade Ratchada — 3 floors, free weights + machines + cardio; hours Mon–Fri 06:00–22:00, Sat–Sun 08:00–22:00; ~71 m from MRT Thailand Cultural Centre. Condo→gym road distance **5.2 km** (walk ≈ 65–75 min one-way — occasional LISS option, not a commute). Oralita Sleep Place itself has a pool + small fitness room (equipment unverified — possible easy-cardio fallback).
 
 ## Decision Log — 2026-10-24 (same day)
 

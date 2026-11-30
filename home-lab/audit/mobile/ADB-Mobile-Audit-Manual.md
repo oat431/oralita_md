@@ -6,7 +6,7 @@ aliases: [ADB Manual, Mobile Audit Manual]
 # ADB Mobile Audit Manual: Redmi Note 14 Pro+ 5G
 
 > **Created:** 2026-09-04
-> **Applies to:** Xiaomi Redmi Note 14 Pro+ 5G (HyperOS), audited from SAHACHAN-LAPTOP (Windows 11)
+> **Applies to:** Xiaomi Redmi Note 14 Pro+ 5G (HyperOS), audited from PANOMETE-LAPTOP (Windows 11)
 > **Checklist:** [[Mobile-Device-Checklist]]
 > **Status:** 🟢 Reference ready, platform-tools install pending (user executes manually)
 
