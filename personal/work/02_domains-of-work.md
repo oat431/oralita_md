@@ -5,8 +5,9 @@ tags: [work, career, occupations, labor-market, classification, isco, isic, pers
 # The Domains of Work: How Many Kinds of Job Are There?
 
 > **Created:** 2026-12-01
-> **Why this note exists:** [[00_domain-of-knowledge-overview]] mapped knowledge into 25 domains, and [[NOTE_16_why-humans-work]] asked why anyone works at all. The obvious next question is the one you actually asked: if knowledge has domains, does work have domains too? How many kinds of job are there? This note answers it the same way note 07 answered the knowledge question: **the count belongs to the map**, and the useful move is to compare the maps.
-> **Builds on:** [[00_domain-of-knowledge-overview]], [[07_kinds-of-knowledge]], [[NOTE_15_ikigai-reason-for-being]], [[NOTE_16_why-humans-work]].
+> **Why this note exists:** [[00_domain-of-knowledge-overview]] mapped knowledge into 25 domains, and [[01_why-humans-work]] asked why anyone works at all. The obvious next question is the one you actually asked: if knowledge has domains, does work have domains too? How many kinds of job are there? This note answers it the same way note 07 answered the knowledge question: **the count belongs to the map**, and the useful move is to compare the maps.
+> **Part of:** [[00_work-overview]] (the work series).
+> **Builds on:** [[00_domain-of-knowledge-overview]], [[07_kinds-of-knowledge]], [[NOTE_15_ikigai-reason-for-being]], [[01_why-humans-work]].
 
 ## TL;DR
 
@@ -206,7 +207,7 @@ Two consequences worth keeping:
 The labour map is being redrawn at its edges, which is where the interesting work is:
 
 - **Platform and gig work** breaks the assumption that a job has an employer. ISCO asks what tasks you perform; ISIC asks what your employer does; a rider for a delivery app is neither cleanly employed nor cleanly self-employed. The maps lag the territory.
-- **Automation** is a map revision in progress, and the numbers disagree (47% of US jobs at high risk in Frey & Osborne, 9% average in the OECD's task-based reanalysis). See [[NOTE_16_why-humans-work]], Section 7: the count belongs to the map.
+- **Automation** is a map revision in progress, and the numbers disagree (47% of US jobs at high risk in Frey & Osborne, 9% average in the OECD's task-based reanalysis). See [[01_why-humans-work]], Section 7: the count belongs to the map.
 - **Bullshit jobs** (Graeber, 2018) are jobs that survive because the map counts them, not because the work is needed. A taxonomy that includes them is measuring organizations, not output.
 - **Care work** is the largest blind spot: unpaid, feminized, and invisible to GDP, yet it is the work that reproduces the labour force every map depends on.
 - **Green jobs** are the newest layer: an entire taxonomy being written in real time, which means early entrants get to help define the categories.
@@ -223,7 +224,7 @@ The practical rule: **pick the map by the question**, then read your own positio
 | "Which industry should I enter?" | ISIC + the sector model |
 | "How is my occupation classified in national statistics?" | ISCO-08 |
 | "Is this company in a growing sector?" | GICS (for listed companies) |
-| "Why does my work feel meaningless or precarious?" | Jahoda's functions ([[NOTE_16_why-humans-work]]) + employment form |
+| "Why does my work feel meaningless or precarious?" | Jahoda's functions ([[01_why-humans-work]]) + employment form |
 | "What should I study?" | The knowledge map ([[00_domain-of-knowledge-overview]]) crossed with the work map |
 
 Then fill your own row. This is the exercise worth doing once a year, and it takes ten minutes:
@@ -239,7 +240,7 @@ Then fill your own row. This is the exercise worth doing once a year, and it tak
 | The Jahoda function it serves best | |
 | The Jahoda function it serves worst | |
 
-The last two rows are the bridge back to [[NOTE_15_ikigai-reason-for-being]] and [[NOTE_16_why-humans-work]]. Ikigai is the compass; these maps are the terrain. A compass without terrain is a mood. Terrain without a compass is a very well-classified way to be lost.
+The last two rows are the bridge back to [[NOTE_15_ikigai-reason-for-being]] and [[01_why-humans-work]]. Ikigai is the compass; these maps are the terrain. A compass without terrain is a mood. Terrain without a compass is a very well-classified way to be lost.
 
 ## 9. Sources
 
@@ -265,7 +266,7 @@ The last two rows are the bridge back to [[NOTE_15_ikigai-reason-for-being]] and
 
 - [[00_domain-of-knowledge-overview]]: the knowledge-side crosswalk; this note is its labour-market mirror.
 - [[07_kinds-of-knowledge]]: the map lesson (axis, resolution, contested borders) applied to work.
-- [[NOTE_16_why-humans-work]]: why the bundle exists; this note is what bundles the market actually sells.
+- [[01_why-humans-work]]: why the bundle exists; this note is what bundles the market actually sells.
 - [[NOTE_15_ikigai-reason-for-being]]: the compass; this note supplies the terrain.
 - [[NOTE_14_choosing-the-next-hobby]]: hobbies as work's mirror image: structured activity without a wage.
 - [[09_computing-and-ict]] and [[06_medicine-and-health]]: the two domains used in the "one worker, many maps" table.

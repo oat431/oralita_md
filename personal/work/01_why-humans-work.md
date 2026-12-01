@@ -6,6 +6,7 @@ tags: [work, philosophy-of-work, labor, meaning, anthropology, economics, person
 
 > **Created:** 2026-12-01
 > **Why this note exists:** [[NOTE_15_ikigai-reason-for-being]] ended with a reason to get up in the morning; [[07_kinds-of-knowledge]] mapped what there is to know. Underneath every career decision sits a question neither note asked: why does the species work at all? Not "why this job", but why the thing itself exists. The answer is less obvious than it looks, and it decides how you should treat your own working life.
+> **Part of:** [[00_work-overview]] (the work series).
 > **Builds on:** [[NOTE_15_ikigai-reason-for-being]] (ikigai as a reason for being, and its four-circle diagram critique), [[07_kinds-of-knowledge]] (the map lesson: the count belongs to the map), [[NOTE_14_choosing-the-next-hobby]] (what makes an activity worth doing).
 
 ## TL;DR
@@ -190,7 +191,7 @@ A five-minute audit, for your own case:
 - [[07_kinds-of-knowledge]]: the map lesson reappears in Section 7, where two automation forecasts disagree because they cut the same question differently.
 - [[10_psychology]]: motivation, well-being, and the latent-function evidence.
 - [[21_ethics]]: what work owes the worker, and whether meaningless work is a wrong, not just a waste.
-- [[NOTE_17_domains-of-work]]: the next note: if work is a bundle, which bundles does the labour market actually sell?
+- [[02_domains-of-work]]: the next note: if work is a bundle, which bundles does the labour market actually sell?
 
 ## Key takeaways
 
