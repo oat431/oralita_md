@@ -26,31 +26,41 @@ The healer's defining relationship is **trust under risk**: a stranger lets you 
 
 ## 2. The family tree
 
+The tree is drawn in two parts so it stays readable. Each edge label gives the move and, where documented, the date; Section 3 tells each story.
+
+**Part 1: the early split**
+
 ```mermaid
-flowchart TD
-    H["HEALER<br/>herbalist, midwife, bone-setter"] -->|"split: learned medicine"| PH["Physician"]
-    H -->|"split: the knife"| BS["Barber-surgeon<br/>hair, teeth, bloodletting, amputation"]
-    H -->|"split: the drug trade"| AP["Apothecary"]
-    H -->|"split: teeth; Egypt, Third Dynasty"| TH["Tooth healer"]
+flowchart LR
+    H["HEALER<br/>herbalist, midwife, bone-setter"] -->|"split"| PH["Physician"]
+    H -->|"split"| BS["Barber-surgeon"]
+    H -->|"split"| AP["Apothecary"]
+    H -->|"split, Egypt"| TH["Tooth healer"]
     H -->|"split"| MW["Midwife"]
-    H -->|"split: temple medicine"| TTM["Thai traditional medicine<br/>แพทย์แผนไทย; Wat Pho"]
-    H -->|"status climb: Nightingale school, 1860"| NU["Nurse"]
-    PRI["Priest and scholar<br/>(ancestor 12)"] -.->|"merge: Salerno began in a monastery"| PH
-    PRI -.->|"merge: Buddhist medicine"| TTM
-    MER["Merchant<br/>(ancestor 10)"] -.->|"merge: Grocers' Company until 1617"| AP
+    H -->|"split"| TTM["Thai traditional medicine<br/>แพทย์แผนไทย"]
+    H -->|"status climb, 1860"| NU["Nurse"]
+    PRI["Priest and scholar<br/>(ancestor 12)"] -.->|"merge"| PH
+    PRI -.->|"merge"| TTM
+    MER["Merchant<br/>(ancestor 10)"] -.->|"merge"| AP
     CAR["Carer and servant<br/>(ancestor 08)"] -.->|"merge"| NU
-    BS -->|"status climb: own company 1745; royal college 1800"| SU["Surgeon"]
-    BS -->|"split: the hair trade stays"| BA["Barber<br/>(to personal services)"]
-    TH -->|"status climb: first dental college, 1840"| DE["Dentist"]
-    BS -.->|"merge: tooth-pulling barbers"| DE
-    AP -->|"status climb: Apothecaries Act, 1815"| GP["General practitioner<br/>(in Britain)"]
-    AP -->|"status climb: Pharmaceutical Society, 1841"| PHA["Pharmacist"]
-    PH -->|"split"| SP["Medical specialists"]
-    PH -->|"new tool: X-rays, 1895"| RAD["Radiologist"]
-    RAD -->|"split: by the 1930s"| RT["Radiographer"]
-    PRI -.->|"merge: Wundt's laboratory, 1879"| PSY["Psychologist<br/>(main ancestor: scholar)"]
-    PH -.->|"merge: physiology"| PSY
-    PH -->|"split: documentation, EHR era"| MS["Medical scribe<br/>now being automated by AI scribes"]
+```
+
+**Part 2: the climbs and the new branches**
+
+```mermaid
+flowchart LR
+    BS["Barber-surgeon"] -->|"status climb, 1745 and 1800"| SU["Surgeon"]
+    BS -->|"split"| BA["Barber<br/>(to personal services)"]
+    TH["Tooth healer"] -->|"status climb, 1840"| DE["Dentist"]
+    BS -.->|"merge"| DE
+    AP["Apothecary"] -->|"status climb, 1815"| GP["General practitioner<br/>(in Britain)"]
+    AP -->|"status climb, 1841"| PHA["Pharmacist"]
+    PH["Physician"] -->|"split"| SP["Medical specialists"]
+    PH -->|"new tool, 1895"| RAD["Radiologist"]
+    RAD -->|"split, by the 1930s"| RT["Radiographer"]
+    PRI["Priest and scholar"] -.->|"merge, 1879"| PSY["Psychologist<br/>(main ancestor: scholar)"]
+    PH -.->|"merge"| PSY
+    PH -->|"split, EHR era"| MS["Medical scribe<br/>being automated by AI scribes"]
     SCR["Scribe<br/>(ancestor 13)"] -.->|"merge"| MS
 ```
 

@@ -26,35 +26,45 @@ What makes someone part of this family is not the medium but the relationship: t
 
 ## 2. The family tree
 
+The tree is drawn in two parts so it stays readable. Each edge label gives the move and, where documented, the date; Section 3 tells each story.
+
+**Part 1: from the scribe to the programmer**
+
 ```mermaid
-flowchart TD
-    S["SCRIBE<br/>writing for administration, c. 3200 BCE"] -->|"split"| CL["Clerk<br/>from Latin clericus"]
+flowchart LR
+    S["SCRIBE<br/>c. 3200 BCE"] -->|"split"| CL["Clerk"]
     S -->|"split"| BK["Bookkeeper"]
-    S -->|"split: calculation; 'computer' recorded 1613"| HC["💀 Human computer"]
-    S -->|"split: book copying"| CO["💀 Copyist<br/>declined after the printing press, c. 1440"]
-    PRI["Priest and scholar<br/>(ancestor 12)"] -.->|"merge: writing entrusted to the clergy"| CL
-    MER["Merchant<br/>(ancestor 10)"] -.->|"merge: double entry, 13th c."| BK
-    CL -->|"new tool: typewriter, 1874"| TY["🧱 Typist<br/>absorbed into office work"]
-    CL -->|"split"| AA["Secretary and administrative assistant"]
-    BK -->|"status climb: royal charter, 1854"| CA["Chartered accountant"]
+    S -->|"split"| HC["💀 Human computer<br/>recorded 1613"]
+    S -->|"split"| CO["💀 Copyist<br/>declined after printing"]
+    PRI["Priest and scholar<br/>(ancestor 12)"] -.->|"merge"| CL
+    MER["Merchant<br/>(ancestor 10)"] -.->|"merge"| BK
+    CL -->|"new tool, 1874"| TY["🧱 Typist"]
+    CL -->|"split"| AA["Secretary and<br/>admin assistant"]
+    BK -->|"status climb, 1854"| CA["Chartered accountant"]
     CA -->|"split"| AU["Auditor, controller, CFO"]
-    HC -->|"new tool: tabulators, 1890 census"| OP["Machine and computer operator"]
+    HC -->|"new tool, 1890"| OP["Machine and<br/>computer operator"]
     OP -->|"split"| SA["System administrator"]
-    HC -->|"new tool: ENIAC, 1945-46"| PR["Programmer"]
-    PR -->|"status climb: NATO conference, 1968"| SE["Software engineer"]
-    ENG["Engineering line<br/>(warrior and builder)"] -.->|"second parent"| SE
-    CSC["Computer scientist<br/>(scholar line, 1962)"] -.->|"third parent"| SE
-    SE -->|"merge: Google, 2003"| SRE["🧱 Site reliability engineer"]
-    SA -.->|"merge"| SRE
-    SE -->|"merge: DevOpsDays, 2009"| DO["🧱 DevOps engineer"]
+    HC -->|"new tool, 1945-46"| PR["Programmer"]
+```
+
+**Part 2: the computing branch**
+
+```mermaid
+flowchart LR
+    PR["Programmer"] -->|"status climb, 1968"| SE["Software engineer"]
+    ENG["Engineering line<br/>(warrior and builder)"] -.->|"merge"| SE
+    CSC["Computer scientist<br/>(scholar line)"] -.->|"merge"| SE
+    SE -->|"merge, 2003"| SRE["🧱 Site reliability engineer"]
+    SE -->|"merge, 2009"| DO["🧱 DevOps engineer"]
+    SE -->|"merge, 2008"| DS["🎓 Data scientist"]
+    SE -->|"new tool"| AIE["🧱 AI engineer"]
+    SE -->|"new tool, 2023"| PE["💀 Prompt engineer"]
+    SE -->|"split"| FDE["🔥 Forward deployed engineer"]
+    PR -->|"new tool, 2025"| VC["🔥 Vibe coding<br/>a practice, not a job"]
+    SA["System administrator"] -.->|"merge"| SRE
     SA -.->|"merge"| DO
-    SE -->|"merge: title coined 2008"| DS["🎓 Data scientist"]
-    STA["Statistician<br/>(scholar and ruler lines)"] -.->|"merge"| DS
-    SE -->|"new tool: language models"| AIE["🧱 AI engineer"]
-    SE -->|"new tool: language models, 2023"| PE["💀 Prompt engineer"]
-    SE -->|"split: work at the customer's site"| FDE["🔥 Forward deployed engineer"]
-    MER -.->|"merge: solutions selling"| FDE
-    PR -->|"new tool: code generation, 2025"| VC["🔥 Vibe coding<br/>a practice, not a job"]
+    STA["Statistician"] -.->|"merge"| DS
+    MER["Merchant<br/>(solutions selling)"] -.->|"merge"| FDE
 ```
 
 ## 3. The branches

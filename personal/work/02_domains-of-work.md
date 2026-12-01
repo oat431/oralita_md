@@ -118,7 +118,7 @@ RIASEC is not a job list; it is a **fit map**. Its customer is the person choosi
 
 ### 3.5 O*NET and ESCO: the skills maps (~1,000 and thousands)
 
-O*NET, run by the US Department of Labor, is the finest public occupation map: **1,016 occupations** on O*NET OnLine, each profiled with skills, knowledge, abilities, work activities, tools, and wages. ESCO is the European counterpart, linking occupations to skills and qualifications, crosswalked to O*NET.
+O*NET, run by the US Department of Labor, is the finest public occupation map: **1,016 occupations** on O*NET OnLine, each profiled with skills, knowledge, abilities, work activities, tools, and wages. ESCO is the European counterpart, linking occupations to skills and qualifications, crosswalked to O*NET (v1.2, May 2024: 3,039 occupations and 13,939 skills).
 
 These are the maps built for **matching**: they answer "what does this job actually require?" rather than "which bucket does it belong to?" That makes them the natural bridge between education and employment, and the reason "skills, not degrees" has become a policy slogan. Note the trade-off: the finer the map, the faster it ages.
 
@@ -152,10 +152,11 @@ Every map above answers a different question. This table is the crosswalk that m
 | **Industry** | What does your employer do? | ISIC Rev.4 | 21 sections, 88 divisions |
 | **Revenue exposure** | What business is this, for an investor? | GICS | 11 sectors |
 | **Interest fit** | What work suits this person? | Holland RIASEC | 6 types |
-| **Skill requirements** | What does the job demand? | O*NET / ESCO | ~1,016 / thousands |
+| **Skill requirements** | What does the job demand? | O*NET / ESCO | ~1,016 / 3,039 (ESCO v1.2) |
 | **Economic era** | Which historical layer? | Fisher-Clark sectors | 3-4 |
 | **Social standing** | How is this work ranked? | Collar colours | 4-5 |
 | **Engagement form** | How are you attached to work? | ILO categories | 2-4 |
+| **Descent** | Where did this job come from? | Family trees ([[00_lineage-of-work-overview]]) | 13 ancestors |
 
 ## 5. One worker, many maps
 
@@ -271,6 +272,8 @@ The last two rows are the bridge back to [[NOTE_15_ikigai-reason-for-being]] and
 - [[NOTE_14_choosing-the-next-hobby]]: hobbies as work's mirror image: structured activity without a wage.
 - [[09_computing-and-ict]] and [[06_medicine-and-health]]: the two domains used in the "one worker, many maps" table.
 - [[17_language-and-linguistics]]: the clearest case of a domain that is also a skill, which is why its labour market ranges from translator to computational linguist.
+- [[03_how-new-jobs-are-born]]: the next note: these maps are snapshots; that note adds time, and a decoder for brand-new titles.
+- [[00_lineage-of-work-overview]]: the axis these maps lack, descent: thirteen family trees of work, with ISIC as the habitat.
 
 ## Key takeaways
 
