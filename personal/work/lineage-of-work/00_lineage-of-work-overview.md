@@ -12,7 +12,7 @@ tags: [work, lineage-of-work, overview, index, occupations, isic, classification
 
 - **Start here, then pick an ancestor.** The forest table below shows every ancestor, what its work acts on, some of its descendants, where they work (ISIC), and which knowledge domains feed them.
 - **Each ancestor note has the same shape:** the ancestor, the family tree, the branches one by one, the moves that shaped the tree, its ISIC habitat, its knowledge bridge, its seams with other trees, and a stub for how people enter it.
-- **Status: pilot.** Two trees are written: [[07_healer]] and [[13_scribe-and-record-keeper]]. The other eleven are planned and appear below without links until they exist.
+- **Status: complete.** All thirteen trees are written; every row below links to its note.
 - **Reading order:** 01 to 13 runs from work on **things**, through work on **people**, to work on **data**. Any entry point works.
 
 ## Why ancestors, and why thirteen
@@ -45,18 +45,18 @@ ISIC Rev.4 section letters are listed in [[02_domains-of-work]], Section 3.2; nu
 
 | # | Ancestor | Works on | Some descendants today | ISIC Rev.4 habitat | Knowledge bridge | Note |
 |---|---|---|---|---|---|---|
-| 01 | Grower and herder | things | farmer, agronomist, veterinarian, food technologist | A, M (75), C (10) | [[07_agriculture-and-veterinary]], [[04_life-sciences]] | planned |
-| 02 | Hunter, fisher and gatherer | things | fisher, forester, miner, park ranger | A, B | [[05_earth-and-space-sciences]], [[04_life-sciences]] | planned |
-| 03 | Maker: smith, potter, weaver | things | machinist, mechanic, mechanical engineer, industrial designer | C, G (45), M (74) | [[08_engineering-and-technology]], [[03_chemistry]] | planned |
-| 04 | Builder: mason, carpenter | things | architect, civil engineer, surveyor, construction manager | F, M (71) | [[08_engineering-and-technology]], [[02_physics]] | planned |
-| 05 | Carrier: porter, sailor, messenger | things | driver, pilot, sailor, courier, logistics manager | H | [[15_geography]], [[08_engineering-and-technology]] | planned |
-| 06 | Warrior and guard | people | soldier, police officer, firefighter, security guard | O (84), N (80) | [[13_political-science]], [[23_law]] | planned |
+| 01 | Grower and herder | things | farmer, agronomist, veterinarian, food technologist | A, M (75), C (10) | [[07_agriculture-and-veterinary]], [[04_life-sciences]] | ✅ [[01_grower-and-herder]] |
+| 02 | Hunter, fisher and gatherer | things | fisher, forester, miner, park ranger | A, B | [[05_earth-and-space-sciences]], [[04_life-sciences]] | ✅ [[02_hunter-fisher-and-gatherer]] |
+| 03 | Maker: smith, potter, weaver | things | machinist, mechanic, mechanical engineer, industrial designer | C, G (45), M (74) | [[08_engineering-and-technology]], [[03_chemistry]] | ✅ [[03_maker]] |
+| 04 | Builder: mason, carpenter | things | architect, civil engineer, surveyor, construction manager | F, M (71) | [[08_engineering-and-technology]], [[02_physics]] | ✅ [[04_builder]] |
+| 05 | Carrier: porter, sailor, messenger | things | driver, pilot, sailor, courier, logistics manager | H | [[15_geography]], [[08_engineering-and-technology]] | ✅ [[05_carrier]] |
+| 06 | Warrior and guard | people | soldier, police officer, firefighter, security guard | O (84), N (80) | [[13_political-science]], [[23_law]] | ✅ [[06_warrior-and-guard]] |
 | 07 | Healer | people | physician, surgeon, pharmacist, nurse, dentist | Q, G (47), C (21) | [[06_medicine-and-health]], [[04_life-sciences]] | ✅ [[07_healer]] |
-| 08 | Carer and servant | people | cook, nanny, cleaner, barber, hotel worker, social worker | I, T, S (96), Q (87, 88) | [[24_education]], [[12_sociology-and-demography]] | planned |
-| 09 | Performer and artist | people | actor, musician, writer, streamer, designer | R, J (58-60), M (74) | [[19_the-arts]], [[18_literature]] | planned |
-| 10 | Merchant | people and data | retailer, banker, marketer, salesperson | G, K, M (73) | [[11_economics]], [[25_business-and-management]] | planned |
-| 11 | Ruler and steward | people and data | manager, civil servant, diplomat, judge | O, M (70) | [[13_political-science]], [[23_law]] | planned |
-| 12 | Priest and scholar | data | cleric, teacher, professor, scientist | S (94), P, M (72) | [[22_religion-and-theology]], [[20_philosophy]] | planned |
+| 08 | Carer and servant | people | cook, nanny, cleaner, barber, hotel worker, social worker | I, T, S (96), Q (87, 88) | [[24_education]], [[12_sociology-and-demography]] | ✅ [[08_carer-and-servant]] |
+| 09 | Performer and artist | people | actor, musician, writer, streamer, designer | R, J (58-60), M (74) | [[19_the-arts]], [[18_literature]] | ✅ [[09_performer-and-artist]] |
+| 10 | Merchant | people and data | retailer, banker, marketer, salesperson | G, K, M (73) | [[11_economics]], [[25_business-and-management]] | ✅ [[10_merchant]] |
+| 11 | Ruler and steward | people and data | manager, civil servant, diplomat, judge | O, M (70) | [[13_political-science]], [[23_law]] | ✅ [[11_ruler-and-steward]] |
+| 12 | Priest and scholar | data | cleric, teacher, professor, scientist | S (94), P, M (72) | [[22_religion-and-theology]], [[20_philosophy]] | ✅ [[12_priest-and-scholar]] |
 | 13 | Scribe and record-keeper | data | clerk, accountant, programmer, software engineer | N (82), M (69), K, J (62, 63) | [[09_computing-and-ict]], [[01_mathematics]] | ✅ [[13_scribe-and-record-keeper]] |
 
 Read the table both ways. Across a row: one family, scattered over several industries. Down the habitat column: ISIC's worldview, where most sections host several families at once. A hospital (Q) employs healers, carers, scribes, and stewards; a bank (K) employs merchants and scribes. That scatter is the occupation-versus-industry lesson of [[02_domains-of-work]] made visible.
@@ -103,7 +103,7 @@ ISIC is the habitat map here, and it has a lineage of its own. The UN has revise
 
 The revisions show the same moves as the job trees. Rev.4 **merged** pieces of four older sections into a brand-new section J, Information and communication: publishing (out of manufacturing), telecommunications (out of transport), computer services (out of business services), and film and broadcasting (out of recreational and cultural services). Rev.5 then **split** J in two. When an industry map has to be redrawn, the territory has moved: J is where the scribe, performer, and carrier trees grew into each other.
 
-## How a tree is built (rules for the remaining eleven)
+## How a tree was built (the rules used for all thirteen)
 
 1. **Start from the ancestor's earliest documented form:** a written record, a law, an inventory of professions.
 2. **Date edges with events, not impressions:** a guild charter, a professional body, a first school, a first recorded use of a title, an official classification change.
@@ -142,4 +142,4 @@ The revisions show the same moves as the job trees. Rev.4 **merged** pieces of f
 - Every edge is one of five moves (split, merge, new tool, status climb, death or absorption), and most jobs have more than one parent.
 - ISIC Rev.4 is the habitat, not the ancestry: one family lives in many industries, and one industry hosts many families.
 - ISIC's own revisions are a fossil record: section J was assembled in 2008 and split in 2023.
-- Pilot status: two trees written (healer, scribe); eleven planned, to be built by the same five rules.
+- All thirteen trees are written, each by the same five rules; the folder is complete.

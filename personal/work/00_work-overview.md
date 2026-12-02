@@ -49,14 +49,13 @@ flowchart TD
 - Every note has the same shape as the meta-learning series: **the question** at the top, a TL;DR, numbered sections, Knowledge connections, Sources, and Key takeaways.
 - All notes carry the tag **#work**: search the tag to find them from anywhere in the vault.
 - Files are numbered in reading order; new notes append as 13, 14, ... when a real question appears.
-- The `lineage-of-work/` subfolder is the series' concrete layer, the way `domain-of-knowledge/` is for meta-learning: one note per ancestral kind of work, each drawn as a family tree. Pilot status: 2 of 13 trees written ([[07_healer]], [[13_scribe-and-record-keeper]]).
+- The `lineage-of-work/` subfolder is the series' concrete layer, the way `domain-of-knowledge/` is for meta-learning: one note per ancestral kind of work, each drawn as a family tree. All 13 trees are written; start at [[00_lineage-of-work-overview]].
 - The folder sits beside [[00_domain-of-knowledge-overview]] on purpose: that series maps **what there is to know**, this one maps **what people do for a living**, and the bridge between them is many-to-many.
 
 ## What comes next
 
 - **The series 01-12 is complete.** All nine candidate notes from the menu are written, plus the job-hunting note that used to live only in the ai folder.
-- **The lineage pilot has eleven trees left:** grower, hunter, maker, builder, carrier, warrior, carer, performer, merchant, ruler, priest. They follow the five building rules in [[00_lineage-of-work-overview]]; the two written trees show the depth each one needs.
-- **Entry paths across the families:** the "how people enter it" stubs in each tree wait for a synthesis note on apprenticeship, credentials, and hiring.
+- **The lineage folder is complete: 13 of 13 trees.** The next step is the synthesis note the stubs point to: entry paths across the families (apprenticeship, credentials, hiring).
 - New notes still join when a real question appears, not to fill a syllabus.
 
 ## Knowledge connections
