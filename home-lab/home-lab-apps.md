@@ -1,7 +1,7 @@
 # Home Lab Server
 
 > A personal server that can host many applications.
-> Last updated: 2026-07-26
+> Last updated: 2026-12-10 (verified after move-back; AdGuard restored)
 
 ---
 

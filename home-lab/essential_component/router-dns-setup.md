@@ -3,7 +3,9 @@
 > Complete walkthrough: point every home device at the homelab AdGuard (`192.168.1.121`)
 > for network-wide ad blocking, and close the IPv6 DNS leak.
 > Router: Huawei ONT (AIS) · Admin: `http://192.168.1.1`
-> Last updated: 2026-10-04
+> Last updated: 2026-12-10
+
+> **2026-12-10 (move back):** the server's IPv6 EUI-64 address came back **identical** (`2405:9800:b500:9736:692:26ff:fe01:ecaf`), same AIS `/64`, so the values in Part 2 are still current. The hometown router was reset (DNS back to itself), so Part 1 + Part 2 must be re-applied, and the UFW `:53` v6 rule re-added on the server.
 
 ---
 
