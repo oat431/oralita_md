@@ -1,7 +1,7 @@
 # Home Lab Server
 
 > A personal server that can host many applications.
-> Last updated: 2026-12-10 (verified after move-back; AdGuard restored)
+> Last updated: 2026-12-10 (move-back verified; Penpot removed; containers updated)
 
 ---
 
@@ -33,6 +33,8 @@
 | OTS | ots | 7006 | [Luzifer/ots](https://github.com/Luzifer/ots) | ✅ |
 | Stirling PDF | pdf-tools | 7007 | [stirlingpdf.com](https://docs.stirlingpdf.com/Installation/Docker%20Install) | ✅ |
 | Byte Stash | snippet | 7008 | [jordan-dalby/ByteStash](https://github.com/jordan-dalby/ByteStash) | ✅ |
+
+> **Decommissioned:** Penpot (`design.panomete.com`, `:7009`) — removed 2026-12-10, replaced by FigCraft. See [[2026-12-10-penpot-removal-and-updates]].
 
 ## Home Lab Monitoring & Observability
 

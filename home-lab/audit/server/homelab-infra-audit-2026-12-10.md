@@ -9,6 +9,8 @@ tags: [homelab, audit, server, move-back]
 > **Context:** Server moved back from Bangkok to the hometown. Router was reset (DHCP/IP reservation removed), packages updated (kernel `7.0.0-48` installed while `7.0.0-38` was running), then a full 9-section pass was done before and after the reboot.
 > **Status:** All services restored and verified. Two router-side items remain (DHCP reservation + DHCP/DNS advertisement) plus the `:53` UFW rules — both are user-side by policy.
 
+> **Update (same day, ~15:45):** router/UFW items verified complete, Penpot decommissioned, and every container stack pulled to current builds. Full record: [[2026-12-10-penpot-removal-and-updates]].
+
 ---
 
 ## Move-Back Findings & Fixes (what today's work actually was)
@@ -87,7 +89,7 @@ tags: [homelab, audit, server, move-back]
 | Item | Status | Notes |
 |------|--------|-------|
 | Docker + Compose | ✅ | 29.10.1 + 5.8.1 |
-| Containers | ✅ | **30 running**, all healthy |
+| Containers | ✅ | **25 running**, all healthy |
 | Restart policy | ✅ | 9 `always` + 20 `unless-stopped` (+ AdGuard `unless-stopped`) |
 | Compose projects | ✅ | 15 projects (`docker compose ls`), DB stacks on `db-network` |
 | Container DNS | ✅ | App/platform containers inherit `127.0.0.1` + `1.1.1.1` |
@@ -165,10 +167,10 @@ tags: [homelab, audit, server, move-back]
 | ByteStash | `bytestash-bytestash-1` | ✅ Up |
 | Stirling PDF | `stirling-pdf` | ✅ healthy |
 | Homarr | `homarr` | ✅ Up |
-| Penpot (5) | `penpot-penpot-*` | ✅ Up |
+| ~~Penpot~~ | — | Decommissioned 2026-12-10 → [[2026-12-10-penpot-removal-and-updates]] |
 | GitHub Stats Extended | `github-stats-extended` | ✅ healthy (fixed today) |
 
-### Databases (untouched today — no external DNS dependency)
+### Databases (updated later the same day — see [[2026-12-10-penpot-removal-and-updates]])
 
 | Service | Container | Status |
 |---------|-----------|--------|
@@ -209,7 +211,7 @@ tags: [homelab, audit, server, move-back]
 | LAN clients seen by AdGuard | ✅ 7 LAN IPs in the log (`.124/.128/.126/.104/.141/.112/.103`), 69 queries `IsFiltered:true` |
 | Container DNS | ✅ `uptime-kuma`, `grafana`, `homarr` resolve externally |
 | Public endpoints | ✅ grafana 302 · search 200 · container 200 · adguard 302 · overview 200 |
-| Containers | ✅ 30 running, 0 unhealthy |
+| Containers | ✅ 25 running, 0 unhealthy |
 
 ---
 
@@ -221,7 +223,7 @@ tags: [homelab, audit, server, move-back]
 | 2 | ~~Router LAN DHCP DNS~~ | ✅ Done | Verified: PC + 7 LAN devices resolve through AdGuard |
 | 3 | ~~Router IPv6 DNS~~ | ✅ Done | AdGuard EUI-64 + Cloudflare spare advertised |
 | 4 | ~~UFW `:53` v4/v6 rules~~ | ✅ Done | 4 rules present; nft v6 counter confirms traffic |
-| 5 | DB containers still hold the old Tailscale forwarder | Ops | Harmless today (no external DNS); recreate at next maintenance |
+| 5 | ~~DB containers stale forwarder~~ | ✅ Done | DB stacks were recreated in the 2026-12-10 update sweep — all now `127.0.0.1` + `1.1.1.1` |
 | 6 | Backup cron + restore test | Ops | Open since July |
 | 7 | Optional disk prune (~12G reclaimable) + 939MB stale `querylog.json.1` | Ops | `docker builder prune` + truncate the old AdGuard log |
 | 8 | No UPS | User | Hardware decision |

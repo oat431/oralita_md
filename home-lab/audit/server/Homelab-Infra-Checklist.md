@@ -20,6 +20,7 @@ tags: [homelab, moc, checklist]
 | 2026-07-27 | [[2026-07-27-db-network-migration-and-fixes]] | db-network migration log |
 | 2026-08-24 | [[2026-08-24-searxng-dns-outage-fix]] | SearXNG DNS outage: host resolv.conf + AdGuard upstream fix |
 | 2026-12-10 | [[homelab-infra-audit-2026-12-10]] | Move-back: AdGuard restore, Tailscale resolv.conf fix, kernel reboot |
+| 2026-12-10 | [[2026-12-10-penpot-removal-and-updates]] | Penpot decommission + full container update sweep |
 
 ## Standing Checklist (verified sections per audit)
 
