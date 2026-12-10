@@ -124,22 +124,30 @@ grafana/search/container/adguard/overview → 302/200/200/302/200 via Cloudflare
 
 ---
 
-## Remaining (user-side)
+## Phase 2 — applied & verified (user-side, 2026-12-10)
 
-1. **UFW `:53` rules** (firewall is user-owned by policy):
-   ```bash
-   sudo ufw allow from 192.168.1.0/24 to any port 53 proto udp comment 'DNS v4 LAN'
-   sudo ufw allow from 192.168.1.0/24 to any port 53 proto tcp comment 'DNS v4 LAN'
-   sudo ufw allow from 2405:9800:b500:9736::/64 to any port 53 proto udp comment 'DNS v6 LAN'
-   sudo ufw allow from 2405:9800:b500:9736::/64 to any port 53 proto tcp comment 'DNS v6 LAN'
-   ```
-   v4 currently works because Docker publishes with its own iptables rules (bypassing UFW); v6 goes through `docker-proxy` and **is** filtered by UFW — this is the exact 2026-10-04 failure mode.
+| Item | Status | Evidence |
+|------|--------|----------|
+| UFW `:53` rules | ✅ | `ufw status numbered` → `[4] 53/udp`, `[5] 53/tcp` from `192.168.1.0/24`; `[7] 53/udp`, `[8] 53/tcp` from `2405:9800:b500:9736::/64`. nftables counter on the v6 rule hit (27 packets) |
+| Router DHCP DNS | ✅ | PC learns `192.168.1.121` + `1.1.1.1` via DHCP |
+| Router IPv6 DNS | ✅ | PC learns `…:ecaf` + `2606:4700:4700::1111` via DHCPv6 |
+| DHCP reservation | ⚠️ | Server still holds `.121`; reservation row itself can only be confirmed in the router UI (MAC `04:92:26:01:ec:af`) |
+| Device-wide filtering | ✅ | AdGuard query log shows LAN clients: `192.168.1.124` (42), `.128` (39), `.126` (8), `.104` (10), `.141` (6), `.112` (4), `.103` (1); 69 entries with `IsFiltered: true`; PC `doubleclick.net` blocked by `\|\|doubleclick.net^` |
 
-2. **Router** ([[router-dns-setup]]):
-   - DHCP reservation `04:92:26:01:ec:af` → `192.168.1.121`
-   - LAN DHCP DNS: primary `192.168.1.121`, secondary `1.1.1.1`
-   - IPv6 DNS: static → `2405:9800:b500:9736:692:26ff:fe01:ecaf`, spare `2606:4700:4700::1111`
-   - Reconnect devices (or `ipconfig /renew`) so they pick up the new DNS
+Notes:
+- After the router change, Windows kept the router's `fe80::1` first in its DNS list until `ipconfig /release6` + `/renew6`; after renewal AdGuard is preferred. `fe80::1` remains last as a fallback.
+- `querylog.json` flushes in ~1000-entry batches (`size_memory: 1000`), so file mtime is not a liveness signal — the UI query log is memory-backed and live.
+- Broken filter list: `nextdns/cname-cloaking-blocklist` URL returns 404 on every refresh (pre-existing; remove/update it in AdGuard).
+- Stale `querylog.json.1` = 939MB (rotated 2026-10-12); safe to truncate at the next cleanup.
+
+Reference values (unchanged from above):
+
+```bash
+sudo ufw allow from 192.168.1.0/24 to any port 53 proto udp comment 'DNS v4 LAN'
+sudo ufw allow from 192.168.1.0/24 to any port 53 proto tcp comment 'DNS v4 LAN'
+sudo ufw allow from 2405:9800:b500:9736::/64 to any port 53 proto udp comment 'DNS v6 LAN'
+sudo ufw allow from 2405:9800:b500:9736::/64 to any port 53 proto tcp comment 'DNS v6 LAN'
+```
 
 ---
 

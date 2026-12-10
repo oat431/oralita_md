@@ -96,4 +96,8 @@ Check: `tailscale debug prefs | grep CorpDNS` → `false`; after reboot `head /e
 
 > **Container caveat:** changing `accept-dns` does **not** fix existing containers — Docker writes `/etc/resolv.conf` at container **creation**, and `restart` does not regenerate it. Recreate the affected services with `docker compose up -d --force-recreate`. With `db-network` apps that's usually enough; DB containers without outbound DNS needs can wait for their next maintenance recreate (they will still show the stale forwarder until then).
 
-See [[2026-12-10-move-back-setup]] for the full recovery run.
+## Query log is written in batches (2026-12-10)
+
+`querylog.json` can sit unchanged for hours on a quiet LAN even though AdGuard answers every query: the file writer accumulates ~1000 entries (`size_memory: 1000`) before flushing. Do **not** judge activity from the file's mtime/size — use the UI (memory-backed), `stats.db` mtime, or generate >1000 queries to force a flush. Verify LAN coverage by checking client IPs in a flushed log (expect the PC, phones, etc., not just the Docker gateway `172.18.0.1`).
+
+Also: the rotated `querylog.json.1` is **939MB** (2026-10-12) inside the volume — truncate at the next cleanup. And the `nextdns/cname-cloaking-blocklist` URL returns 404 on every refresh; remove/replace that filter in the UI.

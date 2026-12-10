@@ -57,14 +57,14 @@ tags: [homelab, audit, server, move-back]
 | Item | Status | Notes |
 |------|--------|-------|
 | Link | ✅ | `enp2s0` up, DHCP lease 192.168.1.121/24, gw 192.168.1.1 |
-| Static IP | ⚠️ | **No DHCP reservation yet** — router-side action pending |
+| Static IP | ⚠️ | Server holds `.121`; reservation row (MAC `04:92:26:01:ec:af`) to confirm in router UI |
 | Host resolver | ✅ | Static `/etc/resolv.conf` (`127.0.0.1` + `1.1.1.1`), Tailscale DNS management **off** |
 | AdGuard DNS | ✅ | Up, `0.0.0.0:53` + `[::]:53`, answers `example.com`, blocks `doubleclick.net` |
-| Local DNS (router) | ⚠️ | Router currently advertises **itself** (`192.168.1.1`); pending switch to AdGuard |
+| Local DNS (router) | ✅ | DHCP DNS = `192.168.1.121` + `1.1.1.1`; DHCPv6 = AdGuard EUI-64 + Cloudflare spare (`fe80::1` remains as last-resort fallback) |
 | Reverse proxy | ✅ | Nginx active, 19 sites enabled, config test OK |
 | TLS/SSL | ✅ | Cloudflare edge |
-| Firewall | ✅ | UFW active, default deny; 4 allow rules (22 v4/v6, 8888/9333 Tailscale-only) |
-| UFW `:53` | ⚠️ | **0 rules on :53** — IPv6 DNS from LAN times out (v4 works via Docker's iptables bypass) |
+| Firewall | ✅ | UFW active, default deny; 8 allow rules (22 v4/v6, 8888/9333 Tailscale-only, 53 v4/v6 from LAN) |
+| UFW `:53` | ✅ | 4 rules present: v4 `192.168.1.0/24`, v6 `2405:9800:b500:9736::/64` (udp+tcp); nft counter confirms v6 hits |
 | Tailscale | ✅ | Server + PC direct connection |
 | Cloudflare Tunnel | ✅ | `cloudflared` active, tunnel reconnected automatically after move + reboot |
 
@@ -205,7 +205,8 @@ tags: [homelab, audit, server, move-back]
 | AdGuard DNS on host | ✅ `dig @127.0.0.1 example.com` → answers |
 | AdGuard blocking | ✅ `doubleclick.net` → `0.0.0.0` |
 | LAN DNS from PC (v4) | ✅ `nslookup example.com 192.168.1.121` → answers |
-| LAN DNS from PC (v6) | ❌ times out — needs UFW `:53` v6 rule |
+| LAN DNS from PC (v6) | ✅ answers; Windows prefers AdGuard after `ipconfig /release6` + `/renew6` |
+| LAN clients seen by AdGuard | ✅ 7 LAN IPs in the log (`.124/.128/.126/.104/.141/.112/.103`), 69 queries `IsFiltered:true` |
 | Container DNS | ✅ `uptime-kuma`, `grafana`, `homarr` resolve externally |
 | Public endpoints | ✅ grafana 302 · search 200 · container 200 · adguard 302 · overview 200 |
 | Containers | ✅ 30 running, 0 unhealthy |
@@ -216,13 +217,13 @@ tags: [homelab, audit, server, move-back]
 
 | # | Item | Owner | Notes |
 |---|------|-------|-------|
-| 1 | DHCP reservation: `04:92:26:01:ec:af` → 192.168.1.121 | **User (router)** | Without it the IP can change on renewal |
-| 2 | Router LAN DHCP DNS → `192.168.1.121` + `1.1.1.1` | **User (router)** | See [[router-dns-setup]] |
-| 3 | Router IPv6 DNS → `2405:9800:b500:9736:692:26ff:fe01:ecaf` + spare | **User (router)** | Address unchanged from pre-move |
-| 4 | UFW `:53` v4/v6 allow rules from LAN | **User (UFW policy)** | v6 is the one that currently fails |
+| 1 | DHCP reservation row — confirm in router UI | **User (router)** | `04:92:26:01:ec:af` → 192.168.1.121; server stays .121, only the UI shows the reservation |
+| 2 | ~~Router LAN DHCP DNS~~ | ✅ Done | Verified: PC + 7 LAN devices resolve through AdGuard |
+| 3 | ~~Router IPv6 DNS~~ | ✅ Done | AdGuard EUI-64 + Cloudflare spare advertised |
+| 4 | ~~UFW `:53` v4/v6 rules~~ | ✅ Done | 4 rules present; nft v6 counter confirms traffic |
 | 5 | DB containers still hold the old Tailscale forwarder | Ops | Harmless today (no external DNS); recreate at next maintenance |
 | 6 | Backup cron + restore test | Ops | Open since July |
-| 7 | Optional disk prune (~12G reclaimable) | Ops | `docker builder prune` + image prune |
+| 7 | Optional disk prune (~12G reclaimable) + 939MB stale `querylog.json.1` | Ops | `docker builder prune` + truncate the old AdGuard log |
 | 8 | No UPS | User | Hardware decision |
 
 ---
