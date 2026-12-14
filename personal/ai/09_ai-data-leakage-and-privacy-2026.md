@@ -26,7 +26,7 @@ None of these justify "don't use AI". All of them justify "engineer the boundary
 
 ## 2. How leakage actually happens: four directions + one amplifier 🧭
 
-From the vault framework (`swe-knowledge/career-path/18_Applied_AI_Engineer/04_AI_Security_and_Guardrails/03_Data_Leakage_and_Privacy_Controls.md`):
+From the vault framework (`occupation-knowledge/13_SCRIBE_AND_RECORD_KEEPER/software_engineer/18_Applied_AI_Engineer/04_AI_Security_and_Guardrails/03_Data_Leakage_and_Privacy_Controls.md`):
 
 | Direction | Mechanism | Example |
 |---|---|---|

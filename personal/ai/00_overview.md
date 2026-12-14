@@ -82,8 +82,8 @@ The order walks one question outward, then back in:
 
 This folder is the public-facing layer: opinions, maps, and calibrated judgments. The textbook-grade fundamental and applied material lives in the separate vault:
 
-- `F:\obsidian_note\ai-knowledge\` - foundations, core ML, foundation models, applied AI engineering, operations, governance. That vault was built from [[12_ai-engineering-knowledge-vault-proposal]] and stocked from [[13_ai-engineering-reading-list]].
-- `F:\obsidian_note\swe-knowledge\career-path\18_Applied_AI_Engineer\` - the six capability areas that frame the whole discipline.
+- `~/knowledge_base/ai-knowledge/` - foundations, core ML, foundation models, applied AI engineering, operations, governance. That vault was built from [[12_ai-engineering-knowledge-vault-proposal]] and stocked from [[13_ai-engineering-reading-list]].
+- `~/knowledge_base/occupation-knowledge/13_SCRIBE_AND_RECORD_KEEPER/software_engineer/18_Applied_AI_Engineer/` - the six capability areas that frame the whole discipline.
 
 Cross-vault references in these notes are written as inline code paths, not wikilinks, because links do not resolve across vaults.
 

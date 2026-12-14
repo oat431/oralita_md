@@ -218,7 +218,7 @@ The paper's own list: no ongoing knowledge updates after pre-training; risk of n
 
 - Source PDF: `F:/papers/DeepSeek LLM Scaling Open source Language Models with Longtermism.pdf`
 - arXiv: https://arxiv.org/abs/2401.02954
-- Related vault material: `F:/obsidian_note/ai-knowledge/03_Foundation_Models_and_LLMs/` (transformers, pretraining and alignment, open vs closed model ecosystem)
+- Related vault material: `~/knowledge_base/ai-knowledge/03_Foundation_Models_and_LLMs/` (transformers, pretraining and alignment, open vs closed model ecosystem)
 
 ---
 

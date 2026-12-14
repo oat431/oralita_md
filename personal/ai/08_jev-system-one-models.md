@@ -164,5 +164,5 @@ Watch for: independent evals, price stability after early access, multimodal sta
 ## Related in vault
 
 - [[07_job-hunting-as-loop-engineering]] - human-gated loops; Jev's confidence routing is the machine version of that gate
-- `swe-knowledge\career-path\18_Applied_AI_Engineer\05_Model_and_Inference_Operations\` - model routing & cost engineering (this is a new routing *primitive*, worth a note update)
-- `swe-knowledge\career-path\18_Applied_AI_Engineer\04_AI_Security_and_Guardrails\` - AutoModeMiddleware = guardrails as a model class
+- `occupation-knowledge\13_SCRIBE_AND_RECORD_KEEPER\software_engineer\18_Applied_AI_Engineer\05_Model_and_Inference_Operations\` - model routing & cost engineering (this is a new routing *primitive*, worth a note update)
+- `occupation-knowledge\13_SCRIBE_AND_RECORD_KEEPER\software_engineer\18_Applied_AI_Engineer\04_AI_Security_and_Guardrails\` - AutoModeMiddleware = guardrails as a model class

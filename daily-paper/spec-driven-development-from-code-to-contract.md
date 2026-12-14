@@ -210,7 +210,7 @@ Section VII (p. 6) argues SDD reshapes the role: developers shift from manual co
 - Source PDF: `F:/papers/Spec-Driven Development From Code to Contract in the Age of AI Conding Assistants.pdf`
 - arXiv: https://arxiv.org/abs/2602.00180
 - Companion paper: [[understanding-specification-driven-code-generation-with-llms]] (Rosa et al., SANER 2026), the empirical companion to this practitioner guide.
-- Cross-vault: agent-driven development checklist at `F:/obsidian_note/swe-knowledge/checklist/ai-checklist/general-agents-driven.md` (contracts such as openapi.yaml feeding generated types).
+- Cross-vault: agent-driven development checklist at `~/knowledge_base/swe-knowledge/checklist/ai-checklist/general-agents-driven.md` (contracts such as openapi.yaml feeding generated types).
 
 ---
 

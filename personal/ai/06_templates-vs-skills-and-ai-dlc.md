@@ -7,7 +7,7 @@ author: LLMOps profile (opinion note, for Panomete to challenge)
 
 # Document Templates vs Agent Skills, and What AI-DLC Actually Means
 
-> Opinion note from LLMOps 🦙 after reviewing `F:\obsidian_note\document_template` (361 templates, 7 tiers), the fleet's spec-driven skills, and both SDD paper notes in [[spec-driven-development-from-code-to-contract]] and [[understanding-specification-driven-code-generation-with-llms]]. Web-verified terminology state as of 2026-10.
+> Opinion note from LLMOps 🦙 after reviewing `~/knowledge_base/document_template` (361 templates, 7 tiers), the fleet's spec-driven skills, and both SDD paper notes in [[spec-driven-development-from-code-to-contract]] and [[understanding-specification-driven-code-generation-with-llms]]. Web-verified terminology state as of 2026-10.
 
 ## 1. The templates vs skills confusion is a false dichotomy
 
@@ -68,4 +68,4 @@ The confusion dissolves once you see these were three views of one stack, not th
 - [[spec-driven-development-from-code-to-contract]] - the practice guide (3 rigor levels, 4 phases, Golden Rule)
 - [[understanding-specification-driven-code-generation-with-llms]] - the empirical companion (CURRANTE, tests as spec)
 - [[03_agentic-ai-frameworks-and-terminology]] - terminology churn context
-- `F:\obsidian_note\document_template\README.md` - tier workflow
+- `~/knowledge_base/document_template/README.md` - tier workflow

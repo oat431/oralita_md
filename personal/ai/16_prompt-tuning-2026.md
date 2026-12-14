@@ -217,7 +217,7 @@ Your day-to-day is Hermes Agent plus Claude Code over hosted QwenCloud models (`
 - [[04_ai-tools-landscape-2026]] - model vs router vs harness vs platform, and where adapters plug in
 - [[13_ai-engineering-reading-list]] - where to go deeper (Raschka on LoRA and "what actually works", Labonne's LLM course)
 - [[09_ai-data-leakage-and-privacy-2026]] - if your training data is user data, this note's ladder has a compliance gate before rung 3
-- ai-knowledge vault: `04_Applied_AI_Engineering/` and `F:\obsidian_note\swe-knowledge\career-path\18_Applied_AI_Engineer\05_Model_and_Inference_Operations\` - the PEFT and inference-ops layer this note summarizes
+- ai-knowledge vault: `04_Applied_AI_Engineering/` and `~/knowledge_base/occupation-knowledge/13_SCRIBE_AND_RECORD_KEEPER/software_engineer/18_Applied_AI_Engineer/05_Model_and_Inference_Operations/` - the PEFT and inference-ops layer this note summarizes
 
 ## Sources (web-verified 2026-11-18)
 

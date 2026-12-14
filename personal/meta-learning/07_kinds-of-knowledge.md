@@ -181,7 +181,7 @@ How to learn each family *properly* is its own note, and it is the second half o
 
 Your `general-knowledge` vault is a living instance of this note: it mirrors the Thai 8-learning-area map folder by folder.
 
-- [01 Foundations of Education](https://github.com/oat431/general-knowledge/tree/main/career/teacher/01_Foundations_of_Education.md): the official 8 learning areas (กลุ่มสาระการเรียนรู้), section 4.2: the curriculum map itself.
+- [01 Foundations of Education](https://github.com/oat431/occupation-knowledge/blob/main/12_PRIEST_AND_SCHOLAR/teacher/01_Foundations_of_Education.md): the official 8 learning areas (กลุ่มสาระการเรียนรู้), section 4.2: the curriculum map itself.
 - [Body of Knowledge - Overview](https://github.com/oat431/general-knowledge/tree/main/body-of-knowledge/Body%20of%20Knowledge%20-%20Overview.md): the subject strands *inside* Thai, English, and Social Studies: the resolution-level point of Section 1.
 - [10 Rationalism](https://github.com/oat431/general-knowledge/tree/main/Philosophy/10_Rationalism.md) and [11 Empiricism](https://github.com/oat431/general-knowledge/tree/main/Philosophy/11_Empiricism.md): the a priori / a posteriori cut of Section 3, in full historical dress.
 - [19 Philosophy of Science](https://github.com/oat431/general-knowledge/tree/main/Philosophy/19_Philosophy_of_Science.md): Kuhn and Popper behind Section 5.

@@ -36,7 +36,7 @@ This vault holds personal notes, health data, financial plans, and private writi
 
 - **Vault owner:** Panomete (oat431)
 - **Vault name:** oralita_md
-- **Vault path:** `F:\obsidian_note\oralita_md`
+- **Vault path:** `~/knowledge_base/oralita_md`
 - **Agent ecosystem:** This vault is also used by a Hermes multi-agent fleet (OraMesLita + specialist profiles). Claude Code is a separate assistant — do not interfere with Hermes soul files or profile configs.
 - **Languages:** Thai for personal/lifestyle notes; English for technical content. Both are valid — follow the note's existing language.
 
@@ -67,17 +67,17 @@ This vault holds personal notes, health data, financial plans, and private writi
 | Fitness | `fitness/00_gym_knowledge/` | Workout knowledge, meal templates |
 | Home lab | `home-lab/` | Infrastructure, DNS, self-hosted services |
 | Templates — Finance | `templates/finance/` | Financial checklists and templates |
-| Hermes soul backups | `F:\obsidian_note\hermes_config_backup\soul-collection\` | DO NOT modify — read-only reference |
+| Hermes soul backups | `~/knowledge_base/hermes_config_backup/soul-collection/` | DO NOT modify — read-only reference |
 
 ### Extended Knowledge (other vaults — read when relevant)
 
 | Domain | Path |
 |--------|------|
-| Software engineering | `F:\obsidian_note\swe-knowledge\` |
-| SWE career path (Senior SWE) | `F:\obsidian_note\swe-knowledge\career-path\02_Senior_Software_Engineer\` |
-| SWEBOK / SEBoK / BABOK / PMBOK / CyBOK | `F:\obsidian_note\swe-knowledge\body-of-knowledge\` |
-| Document templates | `F:\obsidian_note\document_template\` |
-| Software engineering notes | `F:\obsidian_note\swe-knowledge\software-engineering-note\` |
+| Software engineering | `~/knowledge_base/swe-knowledge/` |
+| SWE career path (Senior SWE) | `~/knowledge_base/occupation-knowledge/13_SCRIBE_AND_RECORD_KEEPER/software_engineer/02_Senior_Software_Engineer/` |
+| SWEBOK / SEBoK / BABOK / PMBOK / CyBOK | `~/knowledge_base/swe-knowledge/body-of-knowledge/` |
+| Document templates | `~/knowledge_base/document_template/` |
+| Software engineering notes | `~/knowledge_base/swe-knowledge/software-engineering-note/` |
 
 ---
 
@@ -170,7 +170,7 @@ This vault runs alongside a Hermes multi-agent fleet. Respect these boundaries:
 
 | File/Path | Rule |
 |-----------|------|
-| `F:\obsidian_note\hermes_config_backup\` | Read-only. Never modify. |
+| `~/knowledge_base/hermes_config_backup/` | Read-only. Never modify. |
 | Any `SOUL.md` or `profile-registry.md` | Read-only reference only |
 | `.obsidian/plugins/obsidian-git/` | Do not touch |
 | Hermes memory files | Not your memory system — leave them alone |

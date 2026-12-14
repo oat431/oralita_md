@@ -17,8 +17,8 @@ status: draft
 ## Vault Location & Sibling Relationship
 
 ```
-F:\obsidian_note\ai-knowledge\          <- NEW dedicated AI vault (proposed)
-F:\obsidian_note\swe-knowledge\         <- existing SWE vault (sibling)
+~/knowledge_base/ai-knowledge/          <- NEW dedicated AI vault (proposed)
+~/knowledge_base/swe-knowledge/         <- existing SWE vault (sibling)
 ```
 
 Two vaults, not one merged, because:
@@ -175,7 +175,7 @@ Don't build all 8 pillars at once. Build in this order, matching your reading:
 > ⚠️ These are real architectural decisions - pick before building, like an ADR.
 
 1. **Sibling vault vs. sub-folder?**
- - Sibling vault (`F:\obsidian_note\ai-knowledge\`) -> isolation, clean git history, easy to share independently. **(my recommendation)**
+ - Sibling vault (`~/knowledge_base/ai-knowledge/`) -> isolation, clean git history, easy to share independently. **(my recommendation)**
  - Sub-folder (`swe-knowledge/ai-knowledge/`) -> single Obsidian graph, fewer vault switches.
  - -> If unsure, I recommend sibling. Cross-links still work across vaults if both are in your Obsidian workspace.
 

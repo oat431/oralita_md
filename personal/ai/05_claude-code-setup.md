@@ -30,7 +30,7 @@ created: 2026-08-24
 
 ### 2. Set Your Working Directory
 - Claude Code starts in the directory you open it from.
-- For this vault: open a terminal in `F:\obsidian_note\oralita_md` before running `claude`
+- For this vault: open a terminal in `~/knowledge_base/oralita_md` before running `claude`
 
 ### 3. Permissions
 - On first run, Claude Code asks for file-read/write permissions per folder.

@@ -147,8 +147,8 @@ flowchart LR
 
 **Show (in this order):**
 
-1. **The fleet:** open `F:\obsidian_note\hermes_config_backup\soul-collection\profile-registry.md`. Point at the routing table (16 specialists). Then open `F:\obsidian_note\hermes_config_backup\soul-collection\AI-SDLC\llmops-soul.md` (alt: `...\Life Styles\educator-soul.md`) and read 3-4 lines to show the anatomy: identity, mission, method, output rules. Say: "This is a markdown file. Anyone can write one. That is the whole trick."
-2. **The skills:** open `F:\obsidian_note\hermes_config_backup\workflow\Overview.md`: show the count (113) and the categories. Then open one skill end-to-end: `F:\obsidian_note\hermes_config_backup\workflow\hermes-main-profile\project-launch-checklist\SKILL.md`. Point at frontmatter (name, trigger, when to use) + numbered steps. Say: "A skill is a procedure that worked once, written down so it works every time."
+1. **The fleet:** open `~/knowledge_base/hermes_config_backup/soul-collection/profile-registry.md`. Point at the routing table (16 specialists). Then open `~/knowledge_base/hermes_config_backup/soul-collection/AI-SDLC/llmops-soul.md` (alt: `...\Life Styles\educator-soul.md`) and read 3-4 lines to show the anatomy: identity, mission, method, output rules. Say: "This is a markdown file. Anyone can write one. That is the whole trick."
+2. **The skills:** open `~/knowledge_base/hermes_config_backup/workflow/Overview.md`: show the count (113) and the categories. Then open one skill end-to-end: `~/knowledge_base/hermes_config_backup/workflow/hermes-main-profile/project-launch-checklist/SKILL.md`. Point at frontmatter (name, trigger, when to use) + numbered steps. Say: "A skill is a procedure that worked once, written down so it works every time."
 3. **The loop:** in a fresh terminal run `hermes cron list` (it shows under your default profile), or open `C:\Users\Admin\AppData\Local\hermes\cron\output\7f9258274435\` and show the 50 run files. Open one output file and show what a run report looks like. Tell the story: set up back in June, runs at 9:00, 14:00, 20:00; silent unless something needs me.
    ⚠️ **Screen hygiene:** skim the output folder before showing it. It can contain personal alerts (hardware issues, calendar details). Pick a boring/generic file or show only the folder listing.
 
@@ -252,8 +252,8 @@ flowchart TD
 **Tabs and windows to pre-open (in this order):**
 
 1. This note (Obsidian, on screen).
-2. `F:\obsidian_note\hermes_config_backup\soul-collection\profile-registry.md`
-3. `F:\obsidian_note\hermes_config_backup\workflow\Overview.md` + `...\hermes-main-profile\project-launch-checklist\SKILL.md`
+2. `~/knowledge_base/hermes_config_backup/soul-collection/profile-registry.md`
+3. `~/knowledge_base/hermes_config_backup/workflow/Overview.md` + `...\hermes-main-profile\project-launch-checklist\SKILL.md`
 4. A terminal ready for `hermes cron list` (run it once beforehand to warm it up), or the cron output folder `C:\Users\Admin\AppData\Local\hermes\cron\output\7f9258274435\`
 5. GitHub: job-hunting-loop README
 6. GitHub: loop-engineering checklist
@@ -266,7 +266,7 @@ flowchart TD
 - Zoom to ~125% so the room can read the tables.
 
 **Fallbacks:**
-- No internet: everything except the two GitHub walkthroughs is local. For the case study, open [[07_job-hunting-as-loop-engineering]] (same machinery and diagram, local copy). For the checklists, open the local copies in `F:\obsidian_note\swe-knowledge\checklist\ai-checklist\`.
+- No internet: everything except the two GitHub walkthroughs is local. For the case study, open [[07_job-hunting-as-loop-engineering]] (same machinery and diagram, local copy). For the checklists, open the local copies in `~/knowledge_base/swe-knowledge/checklist/ai-checklist/`.
 - Terminal misbehaving: show the cron output folder instead; same story.
 - Running long: cut the graph segment first, keep the loop case study.
 
