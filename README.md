@@ -2,6 +2,39 @@
 
 My personal Obsidian vault. Not the technical brain (that lives in [swe-knowledge](https://github.com/oat431/swe-knowledge) and [general-knowledge](https://github.com/oat431/general-knowledge)), just my actual life written down: fitness, my home lab, musicals, paper rabbit holes at midnight, wishes for friends' gacha pulls. It syncs between my laptop and tablet, and it's public mostly so I can't get lazy with it.
 
+## Pre-flight: set up `~/knowledge_base`
+
+This repo is part of a series that lives side by side in one folder, `knowledge_base` in your home folder. Notes and agent skills point at each other with paths like `~/knowledge_base/swe-knowledge/…`, so the folder name and the repo names matter.
+
+1. **Create the folder** if you don't have it yet (once per machine):
+
+   ```powershell
+   New-Item -ItemType Directory -Force ~\knowledge_base
+   ```
+
+   On Linux or macOS: `mkdir -p ~/knowledge_base`
+2. **Clone into it.** Keep the default folder names. Clone this repo, plus any others from the series you want:
+
+   ```bash
+   cd ~/knowledge_base
+   git clone https://github.com/oat431/oralita_md.git
+   ```
+
+3. **Open it in Obsidian** as a vault from `~/knowledge_base/oralita_md`.
+
+| Repo | What it holds |
+|---|---|
+| [swe-knowledge](https://github.com/oat431/swe-knowledge) | Software engineering: SWEBOK v4, six Bodies of Knowledge, ship-day checklists |
+| [cs-knowledge](https://github.com/oat431/cs-knowledge) | Computer science body of knowledge |
+| [ai-knowledge](https://github.com/oat431/ai-knowledge) | AI engineering |
+| [general-knowledge](https://github.com/oat431/general-knowledge) | Thai curriculum ป.1–ม.6, humanities, book notes |
+| [occupation-knowledge](https://github.com/oat431/occupation-knowledge) | Occupations by lineage of work, including the software engineer career paths |
+| [document_template](https://github.com/oat431/document_template) | Document templates for spec-driven development |
+| [hermes_config_backup](https://github.com/oat431/hermes_config_backup) | Hermes agent souls, skills and the setup runbook |
+| [oralita_md](https://github.com/oat431/oralita_md) ← this repo | Personal notebook: fitness, home lab, papers, musicals |
+
+`~` is your home folder: `C:\Users\<you>` on Windows, `/home/<you>` on Linux, `/Users/<you>` on macOS. Don't rename the cloned folders: links between repos rely on the names.
+
 ## What's in here
 
 - **[fitness/](https://github.com/oat431/oralita_md/tree/main/fitness)**: training programs and gym knowledge (protein meal templates, warmup protocols, what to do when the gym is packed), plus the boring-but-useful stuff like blood panel baselines and monthly measurements.
