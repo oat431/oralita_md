@@ -21,6 +21,7 @@ tags: [homelab, moc, checklist]
 | 2026-08-24 | [[2026-08-24-searxng-dns-outage-fix]] | SearXNG DNS outage: host resolv.conf + AdGuard upstream fix |
 | 2026-12-10 | [[homelab-infra-audit-2026-12-10]] | Move-back: AdGuard restore, Tailscale resolv.conf fix, kernel reboot |
 | 2026-12-10 | [[2026-12-10-penpot-removal-and-updates]] | Penpot decommission + full container update sweep |
+| 2026-12-23 | [[2026-12-23-hermes-searxng-and-firecrawl]] | Hermes search moved to SearXNG on flowero; Firecrawl plan (not started) |
 
 ## Standing Checklist (verified sections per audit)
 
