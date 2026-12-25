@@ -102,7 +102,7 @@ curl -s -X POST http://100.73.143.25:7009/v2/scrape -H 'Content-Type: applicatio
 
 It works when the reply has `"success":true` and some markdown.
 
-6. Point Hermes at it, in each of the six profiles (Operator can do this), then type `/reload` in open chats:
+6. Point Hermes at it, in every profile (ten now; Operator can do this), then type `/reload` in open chats:
 
 ```bash
 hermes -p <profile> config set FIRECRAWL_API_URL http://100.73.143.25:7009   # use your own instance

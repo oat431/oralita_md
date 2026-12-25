@@ -18,6 +18,7 @@ tags:
 - [[08-MX1-Output-Compatibility]] — which MX1 output and cable are appropriate for each owned headphone/IEM
 - [[09-Xiaomi-Buds-5-Pro-Setup]] — Xiaomi Buds 5 Pro, Xiaomi Earbuds app, EQ, codecs, ANC, and spatial audio
 - [[10-Sony-IER-EX15C-Setup]] — Sony IER-EX15C USB-C IEM: built-in DAC chain, fit/tips, microphonics, EQ, and what not to buy
+- [[11-Moondrop-Old-Fashioned-Setup]] — Moondrop Old Fashioned open-back on-ear: 4.4 mm cable check, polarity test, fit, EQ, and the volume trap when changing to the D1
 
 ## Fundamental knowledge
 

@@ -1,7 +1,7 @@
 ---
 title: BGVP MX1 Output Compatibility
 created: 2026-09-04
-updated: 2026-09-04
+updated: 2026-12-26
 tags:
   - audio
   - bgvp-mx1
@@ -28,6 +28,9 @@ A generic passive 3.5 mm-to-4.4 mm adapter only changes connector geometry. It c
 | Headphone/IEM | MX1 output | Cable | Verdict |
 |---|---|---|---|
 | COZOY D1 | 4.4 mm balanced | Direct 4.4 mm IEM cable | Correct |
+| Moondrop Old Fashioned | 4.4 mm balanced | Moondrop Old Fashioned 4.4 mm cable (direct, 2-pin) | Correct, in use ([[11-Moondrop-Old-Fashioned-Setup]]) |
+| Moondrop Old Fashioned | 3.5 mm single-ended | Moondrop 3.5 mm cable | Correct, and loud enough |
+| Moondrop Old Fashioned | 4.4 mm balanced | 3.5 mm cable with 3.5-to-4.4 mm adapter | Avoid |
 | Sony IER-EX15C | Not applicable | Fixed USB-C cable | Cannot connect — DAC/amp lives in its own USB-C plug ([[10-Sony-IER-EX15C-Setup]]) |
 | Sony WH-1000XM5 | 3.5 mm single-ended | Sony-supplied 3.5 mm stereo cable | Recommended |
 | Sony WH-1000XM5 | 4.4 mm balanced | Generic adapter | Avoid |
@@ -65,6 +68,7 @@ Those figures do not mean the XM5 needs the larger output. The XM5 is a powered 
 - [[08-4.4mm-Balanced-Audio]]
 - [[02-DAC-Amplifier-and-Output-Power]]
 - [[07-Sony-WH1000XM5-Setup]]
+- [[11-Moondrop-Old-Fashioned-Setup]]
 
 ## Sources
 

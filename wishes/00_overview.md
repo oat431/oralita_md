@@ -22,18 +22,18 @@ created: 2026-09-27
 
 Cross-checked against how charm traditions actually categorize blessings (Chinese numismatic charms, Thai Sak Yant, feng shui symbols, Japanese ema/omikuji; all converge on roughly the same set):
 
-| # | Wish type | Given when | Folk anchors & symbols |
-|---|-----------|------------|------------------------|
-| 1 | 🍀 **Luck / Fortune** | gacha pulls, exams, lotteries, any roll of chance | Lucky pennies, wishbones, four-leaf clover, maneki-neko, Norse runes (e.g. *Fehu*, *Wunjo*), omikuji 大吉 |
-| 2 | ❤️ **Love / Relationships** | crushes, anniversaries, matchmaking hopes | Red string of fate, lucky knots, rose/flower language, Venus imagery, love-binding charms |
-| 3 | 🌿 **Health / Healing / Recovery** | illness, surgery, get-well, longevity | Calabash (Chinese medicine charm), Sak Yant healing yantras, candles, "get well" blessings |
-| 4 | 💰 **Prosperity / Wealth / Success** | new job, business launch, New Year, career risks | Chinese wealth charms, coins, rice/lentils (abundance), Jin Chan (money toad), *Fehu* rune |
-| 5 | 🛡️ **Protection / Safety** | travel, danger, warding bad luck, haunted houses | Evil eye (nazar), Sak Yant protection yantras, iron & salt, Thor's hammer (Mjölnir), threshold charms |
-| 6 | 🌅 **New Beginnings** | New Year, moving, fresh starts, graduations | First-star wishes, sky lanterns, sunrise rituals, spring cleansing (sweeping away last year's luck) |
-| 7 | 🕊️ **Peace / Serenity / Comfort** | grief, stress, hard seasons | White candles, doves, water imagery, quiet blessings |
-| 8 | 🌟 **Dreams / Wish-Fulfillment** | big hopes, "may it come true" moments | Wishing wells, shooting stars, birthday candles, dandelion seeds, Kalpavriksha (Hindu-Buddhist wish-tree), Cintamani stone |
-| 9 | 👶 **Children / Family / Fertility** | weddings, expecting parents, family hopes | Kalpavriksha, pomegranates, "many sons" charms, *handle with care; only when wanted* |
-| 10 | 🧭 **Journeys / Safe Passage** | departures, trips, migrations, new chapters | Travel blessings, St. Christopher medals, roadside shrines, bon voyage charms |
+| #   | Wish type                            | Given when                                        | Folk anchors & symbols                                                                                                     |
+| --- | ------------------------------------ | ------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| 1   | 🍀 **Luck / Fortune**                | gacha pulls, exams, lotteries, any roll of chance | Lucky pennies, wishbones, four-leaf clover, maneki-neko, Norse runes (e.g. *Fehu*, *Wunjo*), omikuji 大吉                    |
+| 2   | ❤️ **Love / Relationships**          | crushes, anniversaries, matchmaking hopes         | Red string of fate, lucky knots, rose/flower language, Venus imagery, love-binding charms                                  |
+| 3   | 🌿 **Health / Healing / Recovery**   | illness, surgery, get-well, longevity             | Calabash (Chinese medicine charm), Sak Yant healing yantras, candles, "get well" blessings                                 |
+| 4   | 💰 **Prosperity / Wealth / Success** | new job, business launch, New Year, career risks  | Chinese wealth charms, coins, rice/lentils (abundance), Jin Chan (money toad), *Fehu* rune                                 |
+| 5   | 🛡️ **Protection / Safety**          | travel, danger, warding bad luck, haunted houses  | Evil eye (nazar), Sak Yant protection yantras, iron & salt, Thor's hammer (Mjölnir), threshold charms                      |
+| 6   | 🌅 **New Beginnings**                | New Year, moving, fresh starts, graduations       | First-star wishes, sky lanterns, sunrise rituals, spring cleansing (sweeping away last year's luck)                        |
+| 7   | 🕊️ **Peace / Serenity / Comfort**   | grief, stress, hard seasons                       | White candles, doves, water imagery, quiet blessings                                                                       |
+| 8   | 🌟 **Dreams / Wish-Fulfillment**     | big hopes, "may it come true" moments             | Wishing wells, shooting stars, birthday candles, dandelion seeds, Kalpavriksha (Hindu-Buddhist wish-tree), Cintamani stone |
+| 9   | 👶 **Children / Family / Fertility** | weddings, expecting parents, family hopes         | Kalpavriksha, pomegranates, "many sons" charms, *handle with care; only when wanted*                                       |
+| 10  | 🧭 **Journeys / Safe Passage**       | departures, trips, migrations, new chapters       | Travel blessings, St. Christopher medals, roadside shrines, bon voyage charms                                              |
 
 ### The "chance" subtype: gacha wishes
 
