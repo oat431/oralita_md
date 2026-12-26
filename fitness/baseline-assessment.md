@@ -39,10 +39,9 @@ tags: [fitness, baseline]
 3. **Health:** Drop visceral fat from 20 to <10
 
 ## Current Program
-- **Phases retired 2026-10-24** — phases 1–3 archived to `archive/`; `training/` is the single live program
-- **Calories:** 2,200 kcal/day · protein 160 g/day · steps 8,000 floor
-- **Schedule:** Mon/Wed/Fri strength (PM) + Tue/Thu/Sat walks · Sun rest
-- **Gym:** WE Fitness Esplanade Ratchada — W1 re-entry from 2026-10-26
+- **Restarted 2026-12-26**, weeks 1 to 4: full body Wed and Sat, short walks after dinner. Details: `training/program-overview.md`
+- **Calories and protein:** not set yet, waiting for the first weigh-in
+- The October program is in `archive/program_2026-10/`
 
 ---
 
